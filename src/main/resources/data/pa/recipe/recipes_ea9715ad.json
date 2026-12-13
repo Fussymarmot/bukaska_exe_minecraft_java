@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "B",
+  "C"
+ ],
+ "key": {
+  "B": "minecraft:coal",
+  "C": "minecraft:string"
+ },
+ "result": {
+  "id": "pa:dingle_spawn_egg",
+  "count": 1
+ }
+}

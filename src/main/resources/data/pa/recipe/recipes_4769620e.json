@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " AB",
+  " C "
+ ],
+ "key": {
+  "A": "minecraft:stick",
+  "B": "minecraft:iron_nugget",
+  "C": "minecraft:dirt"
+ },
+ "result": {
+  "id": "pa:maniakybiak_spawn_egg",
+  "count": 1
+ }
+}

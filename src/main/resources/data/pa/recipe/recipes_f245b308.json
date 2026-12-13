@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "A",
+  "B"
+ ],
+ "key": {
+  "A": "minecraft:flint",
+  "B": "minecraft:dirt"
+ },
+ "result": {
+  "id": "pa:bykaskapevobitmosh_spawn_egg",
+  "count": 1
+ }
+}

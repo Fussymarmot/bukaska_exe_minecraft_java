@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "A",
+  "B"
+ ],
+ "key": {
+  "A": "pa:bykaskameet",
+  "B": "pa:breadnuggets"
+ },
+ "result": {
+  "id": "pa:otrava",
+  "count": 1
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "AAA",
+  " B ",
+  " A "
+ ],
+ "key": {
+  "A": "minecraft:iron_nugget"
+ },
+ "result": {
+  "id": "pa:voin_spawn_egg",
+  "count": 1
+ }
+}

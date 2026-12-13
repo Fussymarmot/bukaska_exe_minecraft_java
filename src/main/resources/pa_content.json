@@ -1,0 +1,4330 @@
+{
+ "items": [
+  {
+   "id": "brainbykaska",
+   "stack": 64,
+   "food": {
+    "nutrition": 5,
+    "saturation": 1.0,
+    "always": false
+   },
+   "consume_seconds": 1.6,
+   "anim": "eat",
+   "effects": [
+    {
+     "effect": "wither",
+     "ticks": 13320,
+     "amp": 0
+    }
+   ]
+  },
+  {
+   "id": "breadnuggets",
+   "stack": 64,
+   "food": {
+    "nutrition": 5,
+    "saturation": 7.0,
+    "always": true
+   },
+   "consume_seconds": 1.6,
+   "anim": "eat"
+  },
+  {
+   "id": "broken_vape",
+   "stack": 1
+  },
+  {
+   "id": "bykaskadobri",
+   "stack": 1,
+   "food": {
+    "nutrition": 6,
+    "saturation": 10.8,
+    "always": false
+   },
+   "consume_seconds": 1.6,
+   "anim": "drink",
+   "effects": [
+    {
+     "effect": "absorption",
+     "ticks": 300,
+     "amp": 2
+    }
+   ],
+   "remove_effects": [
+    "wither",
+    "wither"
+   ]
+  },
+  {
+   "id": "bykaskadoevil",
+   "stack": 1,
+   "food": {
+    "nutrition": 0,
+    "saturation": 0.0,
+    "always": false
+   },
+   "consume_seconds": 1.6,
+   "anim": "drink",
+   "effects": [
+    {
+     "effect": "absorption",
+     "ticks": 600,
+     "amp": 1
+    },
+    {
+     "effect": "hunger",
+     "ticks": 200,
+     "amp": 99
+    }
+   ]
+  },
+  {
+   "id": "bykaskadoshirak",
+   "stack": 64,
+   "food": {
+    "nutrition": 5,
+    "saturation": 8.0,
+    "always": false
+   },
+   "consume_seconds": 1.6,
+   "anim": "eat",
+   "cooldown": 1,
+   "remove_effects": [
+    "nausea"
+   ]
+  },
+  {
+   "id": "bykaskameet",
+   "stack": 64,
+   "food": {
+    "nutrition": 2,
+    "saturation": 0.4,
+    "always": false
+   },
+   "consume_seconds": 1.6,
+   "anim": "eat",
+   "cooldown": 1,
+   "effects": [
+    {
+     "effect": "nausea",
+     "ticks": 60,
+     "amp": 0
+    }
+   ]
+  },
+  {
+   "id": "bykaskamet",
+   "stack": 1,
+   "cooldown": 6.0,
+   "gun": "bykaskamet_bullet"
+  },
+  {
+   "id": "bykaskametal",
+   "stack": 64
+  },
+  {
+   "id": "bykaskashark",
+   "stack": 1,
+   "food": {
+    "nutrition": 10,
+    "saturation": 10.0,
+    "always": false
+   },
+   "consume_seconds": 1.6,
+   "anim": "eat",
+   "effects": [
+    {
+     "effect": "hunger",
+     "ticks": 300,
+     "amp": 0
+    }
+   ]
+  },
+  {
+   "id": "bykaskgats1",
+   "stack": 64,
+   "food": {
+    "nutrition": 2,
+    "saturation": 2.0,
+    "always": false
+   },
+   "consume_seconds": 1.6,
+   "anim": "eat",
+   "cooldown": 1,
+   "effects": [
+    {
+     "effect": "health_boost",
+     "ticks": 1200,
+     "amp": 0
+    }
+   ]
+  },
+  {
+   "id": "bykaskgats2",
+   "stack": 64,
+   "food": {
+    "nutrition": 1,
+    "saturation": 0.2,
+    "always": false
+   },
+   "consume_seconds": 1.6,
+   "anim": "eat",
+   "cooldown": 1,
+   "effects": [
+    {
+     "effect": "jump_boost",
+     "ticks": 600,
+     "amp": 1
+    },
+    {
+     "effect": "wither",
+     "ticks": 600,
+     "amp": 0
+    }
+   ]
+  },
+  {
+   "id": "bykaskgats3",
+   "stack": 64,
+   "food": {
+    "nutrition": 4,
+    "saturation": 7.2,
+    "always": false
+   },
+   "consume_seconds": 1.6,
+   "anim": "eat",
+   "cooldown": 1,
+   "effects": [
+    {
+     "effect": "haste",
+     "ticks": 600,
+     "amp": 1
+    }
+   ]
+  },
+  {
+   "id": "bykaskgats4",
+   "stack": 64,
+   "food": {
+    "nutrition": 1,
+    "saturation": 0.6,
+    "always": false
+   },
+   "consume_seconds": 1.6,
+   "anim": "eat",
+   "cooldown": 1,
+   "effects": [
+    {
+     "effect": "jump_boost",
+     "ticks": 1200,
+     "amp": 0
+    }
+   ]
+  },
+  {
+   "id": "bykaskgats5",
+   "stack": 64,
+   "food": {
+    "nutrition": 3,
+    "saturation": 0.6,
+    "always": false
+   },
+   "consume_seconds": 1.6,
+   "anim": "eat",
+   "cooldown": 1,
+   "effects": [
+    {
+     "effect": "nausea",
+     "ticks": 200,
+     "amp": 0
+    },
+    {
+     "effect": "strength",
+     "ticks": 200,
+     "amp": 0
+    }
+   ]
+  },
+  {
+   "id": "bykaskgats6",
+   "stack": 64,
+   "food": {
+    "nutrition": 1,
+    "saturation": 0.2,
+    "always": false
+   },
+   "consume_seconds": 1.6,
+   "anim": "eat",
+   "cooldown": 1,
+   "effects": [
+    {
+     "effect": "levitation",
+     "ticks": 100,
+     "amp": 0
+    }
+   ]
+  },
+  {
+   "id": "caaadssdergg",
+   "stack": 1,
+   "cooldown": 210.0,
+   "gun": "caaadssdergg_bullet",
+   "infinite": true
+  },
+  {
+   "id": "coocedbykaskashark",
+   "stack": 1,
+   "food": {
+    "nutrition": 20,
+    "saturation": 40.0,
+    "always": false
+   },
+   "consume_seconds": 1.6,
+   "anim": "eat"
+  },
+  {
+   "id": "gearmodel",
+   "stack": 64,
+   "fuel_ticks": 400
+  },
+  {
+   "id": "lapsabykaseki",
+   "stack": 64,
+   "food": {
+    "nutrition": 3,
+    "saturation": 2.4,
+    "always": false
+   },
+   "consume_seconds": 1.6,
+   "anim": "eat",
+   "cooldown": 1,
+   "effects": [
+    {
+     "effect": "hunger",
+     "ticks": 100,
+     "amp": 0
+    },
+    {
+     "effect": "nausea",
+     "ticks": 100,
+     "amp": 0
+    }
+   ]
+  },
+  {
+   "id": "levitation_bykaska",
+   "stack": 64,
+   "food": {
+    "nutrition": 0,
+    "saturation": 0.0,
+    "always": false
+   },
+   "consume_seconds": 0.1,
+   "anim": "drink",
+   "cooldown": 1,
+   "effects": [
+    {
+     "effect": "levitation",
+     "ticks": 20,
+     "amp": 0
+    }
+   ]
+  },
+  {
+   "id": "nullparilka",
+   "stack": 1
+  },
+  {
+   "id": "otrava",
+   "stack": 64,
+   "food": {
+    "nutrition": 20,
+    "saturation": 0.0,
+    "always": true
+   },
+   "consume_seconds": 1.6,
+   "anim": "eat",
+   "effects": [
+    {
+     "effect": "wither",
+     "ticks": 1999980,
+     "amp": 0
+    },
+    {
+     "effect": "hunger",
+     "ticks": 1999980,
+     "amp": 0
+    },
+    {
+     "effect": "nausea",
+     "ticks": 1999980,
+     "amp": 0
+    }
+   ]
+  },
+  {
+   "id": "parilka",
+   "stack": 1,
+   "food": {
+    "nutrition": 0,
+    "saturation": 0.0,
+    "always": true
+   },
+   "consume_seconds": 1.6,
+   "anim": "drink",
+   "cooldown": 35,
+   "effects": [
+    {
+     "effect": "water_breathing",
+     "ticks": 500,
+     "amp": 0
+    }
+   ]
+  },
+  {
+   "id": "parilka2",
+   "stack": 1,
+   "food": {
+    "nutrition": 0,
+    "saturation": 0.0,
+    "always": true
+   },
+   "consume_seconds": 1.6,
+   "anim": "drink",
+   "converts_to": "parilka2",
+   "cooldown": 35,
+   "effects": [
+    {
+     "effect": "haste",
+     "ticks": 500,
+     "amp": 1
+    },
+    {
+     "effect": "saturation",
+     "ticks": 400,
+     "amp": 0
+    }
+   ]
+  },
+  {
+   "id": "parilka3",
+   "stack": 1,
+   "food": {
+    "nutrition": 0,
+    "saturation": 0.0,
+    "always": true
+   },
+   "consume_seconds": 1.6,
+   "anim": "drink",
+   "cooldown": 35,
+   "effects": [
+    {
+     "effect": "strength",
+     "ticks": 500,
+     "amp": 0
+    }
+   ]
+  },
+  {
+   "id": "parilka4",
+   "stack": 1,
+   "food": {
+    "nutrition": 0,
+    "saturation": 0.0,
+    "always": true
+   },
+   "consume_seconds": 1.6,
+   "anim": "drink",
+   "converts_to": "parilka4",
+   "cooldown": 35,
+   "effects": [
+    {
+     "effect": "instant_health",
+     "ticks": 20,
+     "amp": 1
+    },
+    {
+     "effect": "regeneration",
+     "ticks": 300,
+     "amp": 0
+    }
+   ]
+  },
+  {
+   "id": "parilka5",
+   "stack": 1,
+   "food": {
+    "nutrition": 0,
+    "saturation": 0.0,
+    "always": true
+   },
+   "consume_seconds": 1.6,
+   "anim": "drink",
+   "converts_to": "parilka5",
+   "cooldown": 1,
+   "effects": [
+    {
+     "effect": "blindness",
+     "ticks": 60,
+     "amp": 0
+    },
+    {
+     "effect": "health_boost",
+     "ticks": 2400,
+     "amp": 1
+    },
+    {
+     "effect": "mining_fatigue",
+     "ticks": 2600,
+     "amp": 2
+    }
+   ]
+  },
+  {
+   "id": "parilkagranata2",
+   "stack": 1,
+   "cooldown": 0.5,
+   "gun": "parilkagranata2_bullet"
+  },
+  {
+   "id": "parilkakill",
+   "stack": 1,
+   "cooldown": 0.2,
+   "gun": "parilkakill_bullet",
+   "infinite": true
+  },
+  {
+   "id": "strikeparilka",
+   "stack": 1,
+   "cooldown": 0.2,
+   "gun": "strikeparilka_bullet"
+  }
+ ],
+ "blocks": [
+  {
+   "id": "bykaskabones",
+   "hardness": 0.3,
+   "resistance": 1.0,
+   "friction": 0.4,
+   "light": 0,
+   "sound": "normal",
+   "map_color": "#FFFFFF",
+   "tags": [
+    "wood"
+   ]
+  },
+  {
+   "id": "corruptblock",
+   "hardness": 3.0,
+   "resistance": 3.0,
+   "friction": 0.4,
+   "light": 0,
+   "sound": "moss_carpet",
+   "map_color": "#995BB2",
+   "tags": [
+    "wood"
+   ]
+  },
+  {
+   "id": "ebonit",
+   "hardness": 5.0,
+   "resistance": 3.0,
+   "friction": 0.4,
+   "light": 0,
+   "sound": "normal",
+   "map_color": "#563A5E",
+   "tags": [
+    "wood"
+   ]
+  }
+ ],
+ "mobs": [
+  {
+   "id": "batman",
+   "width": 0.5,
+   "height": 0.9,
+   "scale": 1,
+   "health": 6,
+   "speed": 0.1,
+   "families": [
+    "bat",
+    "mob"
+   ],
+   "swim": true,
+   "flying": true,
+   "xp": 10.0
+  },
+  {
+   "id": "bigfatnigga",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 50,
+   "speed": 0.23,
+   "families": [
+    "monster"
+   ],
+   "attack": 5,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "irongolem",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 25,
+   "spawn_entity": {
+    "id": "niggrrertrerrr",
+    "wait_min": 1,
+    "wait_max": 1,
+    "count": 2,
+    "single_use": true
+   },
+   "xp": 30.0,
+   "loot": "bigfatnigga"
+  },
+  {
+   "id": "blacknigaa",
+   "width": 0.6,
+   "height": 1.8,
+   "scale": 1,
+   "health": 20,
+   "speed": 0.23,
+   "families": [
+    "nigger"
+   ],
+   "attack": 3,
+   "swim": true,
+   "panic": true,
+   "stroll": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "chigan",
+    "player",
+    "vex",
+    "zombie_pigman",
+    "zombie_villager"
+   ],
+   "target_must_see": false,
+   "target_radius": 25,
+   "avoid": {
+    "families": [
+     "illager",
+     "vex",
+     "zombie",
+     "zombie_pigman",
+     "zombie_villager"
+    ],
+    "dist": 6,
+    "walk": 1,
+    "sprint": 1.2
+   },
+   "xp": 10.0,
+   "loot": "blacknigaa",
+   "equipment": [
+    [
+     {
+      "item": null,
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "bomber",
+   "width": 0.6,
+   "height": 1.8,
+   "scale": 1,
+   "health": 30,
+   "speed": 0.25,
+   "families": [
+    "player"
+   ],
+   "attack": 3,
+   "swim": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "monster"
+   ],
+   "target_must_see": true,
+   "target_radius": 0.0,
+   "avoid": {
+    "families": [
+     "cat",
+     "ocelot"
+    ],
+    "dist": 6,
+    "walk": 1,
+    "sprint": 1.2
+   },
+   "xp": 5.0,
+   "loot": null
+  },
+  {
+   "id": "bukaskagastrobiter",
+   "width": 0.6,
+   "height": 1.8,
+   "scale": 1,
+   "health": 20,
+   "speed": 0.18,
+   "families": [
+    "player"
+   ],
+   "attack": 2,
+   "open_doors": true,
+   "stroll": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "chigan",
+    "monster",
+    "vex",
+    "zombie_pigman",
+    "zombie_villager"
+   ],
+   "target_must_see": false,
+   "target_radius": 25,
+   "xp": 15.0,
+   "loot": "bukaskagastrobiter",
+   "equipment": [
+    [
+     {
+      "item": "minecraft:air",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:brick",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:bucket",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:golden_helmet",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:golden_pickaxe",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:iron_pickaxe",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:iron_shovel",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:shears",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:stone_pickaxe",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:stone_shovel",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:wooden_pickaxe",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:wooden_shovel",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:brush",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "bykaksaprohisiy",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 13,
+   "speed": 0.25,
+   "families": [
+    "player"
+   ],
+   "attack": 3,
+   "panic": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "monster",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 100,
+   "avoid": {
+    "families": [
+     "monster"
+    ],
+    "dist": 6,
+    "walk": 1,
+    "sprint": 1.2
+   },
+   "xp": 10.0,
+   "loot": "bykaksaprohisiy"
+  },
+  {
+   "id": "bykaska",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 15,
+   "speed": 0.31,
+   "families": [
+    "player"
+   ],
+   "attack": 2,
+   "open_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "irongolem",
+    "monster",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 100,
+   "avoid": {
+    "families": [
+     "bykaskabandit",
+     "parazitik"
+    ],
+    "dist": 6,
+    "walk": 1,
+    "sprint": 1.2
+   },
+   "xp": 5.0,
+   "loot": "bykaska"
+  },
+  {
+   "id": "bykaskaalkaeh",
+   "width": 0.6,
+   "height": 1.8,
+   "scale": 1,
+   "health": 50,
+   "speed": 0.21,
+   "families": [
+    "player"
+   ],
+   "attack": 3,
+   "panic": true,
+   "break_doors": true,
+   "stroll": true,
+   "look_at_player": true,
+   "can_climb": true,
+   "xp": 68.0,
+   "trades": [
+    {
+     "wants": [
+      {
+       "item": "pa:levitation_bykaska",
+       "n": 3
+      }
+     ],
+     "gives": {
+      "item": "pa:breadnuggets",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:levitation_bykaska",
+       "n": 5
+      }
+     ],
+     "gives": {
+      "item": "pa:bykaskadobri",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:broken_vape",
+       "n": 1
+      }
+     ],
+     "gives": {
+      "item": "pa:levitation_bykaska",
+      "n": 13
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:bykaskashark",
+       "n": 1
+      }
+     ],
+     "gives": {
+      "item": "pa:levitation_bykaska",
+      "n": 20
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:levitation_bykaska",
+       "n": 60
+      },
+      {
+       "item": "pa:broken_vape",
+       "n": 1
+      }
+     ],
+     "gives": {
+      "item": "pa:nullparilka",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "minecraft:emerald",
+       "n": 1
+      }
+     ],
+     "gives": {
+      "item": "minecraft:emerald",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "minecraft:emerald",
+       "n": 1
+      }
+     ],
+     "gives": {
+      "item": "minecraft:emerald",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:levitation_bykaska",
+       "n": 10
+      }
+     ],
+     "gives": {
+      "item": "pa:gearmodel",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:levitation_bykaska",
+       "n": 10
+      }
+     ],
+     "gives": {
+      "item": "pa:bykaskametal",
+      "n": 2
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:nullparilka",
+       "n": 1
+      }
+     ],
+     "gives": {
+      "item": "pa:levitation_bykaska",
+      "n": 40
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:levitation_bykaska",
+       "n": 50
+      }
+     ],
+     "gives": {
+      "item": "pa:strikeparilka",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:levitation_bykaska",
+       "n": 64
+      }
+     ],
+     "gives": {
+      "item": "pa:parilkagranata2",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    }
+   ]
+  },
+  {
+   "id": "bykaskabanditranger",
+   "width": 0.6,
+   "height": 1.95,
+   "scale": 1,
+   "health": 18,
+   "speed": 0.21,
+   "families": [
+    "monster"
+   ],
+   "panic": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "targets": [
+    "baby_turtle",
+    "irongolem",
+    "player"
+   ],
+   "target_must_see": false,
+   "target_radius": 80,
+   "avoid": {
+    "families": [
+     "player",
+     "wolf"
+    ],
+    "dist": 6,
+    "walk": 1,
+    "sprint": 1.2
+   },
+   "ranged": {
+    "projectile": "fireball",
+    "interval_min": 1,
+    "interval_max": 3,
+    "radius": 15
+   },
+   "xp": 20.0,
+   "loot": "bykaskabanditranger",
+   "equipment": [
+    [
+     {
+      "item": "minecraft:air",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:bow",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:crossbow",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "bykaskabangit",
+   "width": 0.6,
+   "height": 1.9,
+   "scale": 1,
+   "health": 21,
+   "speed": 0.21,
+   "families": [
+    "monster"
+   ],
+   "attack": 3,
+   "open_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "illager",
+    "irongolem",
+    "pillager",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 80,
+   "xp": 5.0,
+   "loot": "bykaskabangit",
+   "equipment": [
+    [
+     {
+      "item": "minecraft:air",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:golden_sword",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:iron_axe",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:iron_hoe",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:iron_sword",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:lead",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:shield",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:stone_sword",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:wooden_sword",
+      "weight": 1
+     }
+    ],
+    [
+     {
+      "item": "minecraft:air",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:chainmail_helmet",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:golden_helmet",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:iron_helmet",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:leather_helmet",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:turtle_helmet",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "bykaskabariga",
+   "width": 0.6,
+   "height": 1.8,
+   "scale": 1,
+   "health": 50,
+   "speed": 0.21,
+   "families": [
+    "player"
+   ],
+   "attack": 3,
+   "swim": true,
+   "panic": true,
+   "open_doors": true,
+   "stroll": true,
+   "look_at_player": true,
+   "can_climb": true,
+   "xp": 68.0,
+   "trades": [
+    {
+     "wants": [
+      {
+       "item": "pa:levitation_bykaska",
+       "n": 3
+      }
+     ],
+     "gives": {
+      "item": "pa:breadnuggets",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:levitation_bykaska",
+       "n": 5
+      }
+     ],
+     "gives": {
+      "item": "pa:bykaskadobri",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:broken_vape",
+       "n": 1
+      }
+     ],
+     "gives": {
+      "item": "pa:levitation_bykaska",
+      "n": 13
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:bykaskashark",
+       "n": 1
+      }
+     ],
+     "gives": {
+      "item": "pa:levitation_bykaska",
+      "n": 20
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:levitation_bykaska",
+       "n": 60
+      },
+      {
+       "item": "pa:broken_vape",
+       "n": 1
+      }
+     ],
+     "gives": {
+      "item": "pa:nullparilka",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "minecraft:emerald",
+       "n": 1
+      }
+     ],
+     "gives": {
+      "item": "minecraft:emerald",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "minecraft:emerald",
+       "n": 1
+      }
+     ],
+     "gives": {
+      "item": "minecraft:emerald",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:levitation_bykaska",
+       "n": 10
+      }
+     ],
+     "gives": {
+      "item": "pa:gearmodel",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:levitation_bykaska",
+       "n": 10
+      }
+     ],
+     "gives": {
+      "item": "pa:bykaskametal",
+      "n": 2
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:nullparilka",
+       "n": 1
+      }
+     ],
+     "gives": {
+      "item": "pa:levitation_bykaska",
+      "n": 40
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:levitation_bykaska",
+       "n": 50
+      }
+     ],
+     "gives": {
+      "item": "pa:strikeparilka",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:levitation_bykaska",
+       "n": 64
+      }
+     ],
+     "gives": {
+      "item": "pa:parilkagranata2",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    }
+   ]
+  },
+  {
+   "id": "bykaskabogach",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 25,
+   "speed": 0.3,
+   "families": [
+    "player",
+    "bogatiy"
+   ],
+   "attack": 5,
+   "open_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "bomj",
+    "irongolem",
+    "monster",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 100,
+   "avoid": {
+    "families": [
+     "bykaskabandit",
+     "parazitik"
+    ],
+    "dist": 6,
+    "walk": 1,
+    "sprint": 1.2
+   },
+   "ranged": {
+    "projectile": "fireball",
+    "interval_min": 1,
+    "interval_max": 3,
+    "radius": 15
+   },
+   "xp": 5.0,
+   "loot": "bykaskabogach"
+  },
+  {
+   "id": "bykaskabomj",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 15,
+   "speed": 0.29,
+   "families": [
+    "player",
+    "bomj"
+   ],
+   "attack": 3,
+   "leap": true,
+   "open_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "bogatiy",
+    "irongolem",
+    "monster",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 100,
+   "avoid": {
+    "families": [
+     "bykaskabandit",
+     "parazitik"
+    ],
+    "dist": 6,
+    "walk": 1,
+    "sprint": 1.2
+   },
+   "xp": 5.0,
+   "loot": "bykaskabomj"
+  },
+  {
+   "id": "bykaskabomj22",
+   "width": 0.6,
+   "height": 1.8,
+   "scale": 1,
+   "health": 50,
+   "speed": 0.21,
+   "families": [
+    "player"
+   ],
+   "attack": 3,
+   "swim": true,
+   "panic": true,
+   "open_doors": true,
+   "stroll": true,
+   "look_at_player": true,
+   "can_climb": true,
+   "xp": 68.0,
+   "trades": [
+    {
+     "wants": [
+      {
+       "item": "pa:levitation_bykaska",
+       "n": 3
+      }
+     ],
+     "gives": {
+      "item": "pa:breadnuggets",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:levitation_bykaska",
+       "n": 5
+      }
+     ],
+     "gives": {
+      "item": "pa:bykaskadobri",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:broken_vape",
+       "n": 1
+      }
+     ],
+     "gives": {
+      "item": "pa:levitation_bykaska",
+      "n": 13
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:bykaskashark",
+       "n": 1
+      }
+     ],
+     "gives": {
+      "item": "pa:levitation_bykaska",
+      "n": 20
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:levitation_bykaska",
+       "n": 60
+      },
+      {
+       "item": "pa:broken_vape",
+       "n": 1
+      }
+     ],
+     "gives": {
+      "item": "pa:nullparilka",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "minecraft:emerald",
+       "n": 1
+      }
+     ],
+     "gives": {
+      "item": "minecraft:emerald",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "minecraft:emerald",
+       "n": 1
+      }
+     ],
+     "gives": {
+      "item": "minecraft:emerald",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:levitation_bykaska",
+       "n": 10
+      }
+     ],
+     "gives": {
+      "item": "pa:gearmodel",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:levitation_bykaska",
+       "n": 10
+      }
+     ],
+     "gives": {
+      "item": "pa:bykaskametal",
+      "n": 2
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:nullparilka",
+       "n": 1
+      }
+     ],
+     "gives": {
+      "item": "pa:levitation_bykaska",
+      "n": 40
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:levitation_bykaska",
+       "n": 50
+      }
+     ],
+     "gives": {
+      "item": "pa:strikeparilka",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    },
+    {
+     "wants": [
+      {
+       "item": "pa:levitation_bykaska",
+       "n": 64
+      }
+     ],
+     "gives": {
+      "item": "pa:parilkagranata2",
+      "n": 1
+     },
+     "max_uses": 10,
+     "xp": 1
+    }
+   ]
+  },
+  {
+   "id": "bykaskacorpse",
+   "width": 0.6,
+   "height": 1.8,
+   "scale": 1,
+   "health": 8,
+   "speed": 0,
+   "families": [
+    "pig"
+   ],
+   "open_doors": true,
+   "stroll": true,
+   "look_at_player": true,
+   "can_climb": true,
+   "avoid": {
+    "families": [
+     "illager",
+     "vex",
+     "zombie",
+     "zombie_pigman",
+     "zombie_villager"
+    ],
+    "dist": 6,
+    "walk": 1,
+    "sprint": 1.2
+   },
+   "xp": 10.0,
+   "loot": "bykaskacorpse"
+  },
+  {
+   "id": "bykaskadobriden",
+   "width": 0.6,
+   "height": 1.8,
+   "scale": 1.5,
+   "health": 10,
+   "speed": 0,
+   "families": [
+    "monster"
+   ],
+   "attack": 0,
+   "fire_immune": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "player"
+   ],
+   "target_must_see": true,
+   "target_radius": 0.0,
+   "xp": 5.0,
+   "loot": "bykaskadobriden"
+  },
+  {
+   "id": "bykaskadoctor",
+   "width": 0.6,
+   "height": 1.8,
+   "scale": 1,
+   "health": 20,
+   "speed": 0.5,
+   "families": [
+    "player"
+   ],
+   "swim": true,
+   "panic": true,
+   "open_doors": true,
+   "stroll": true,
+   "look_at_player": true,
+   "can_climb": true,
+   "avoid": {
+    "families": [
+     "illager",
+     "vex",
+     "zombie",
+     "zombie_pigman",
+     "zombie_villager"
+    ],
+    "dist": 6,
+    "walk": 1,
+    "sprint": 1.2
+   },
+   "xp": 10.0
+  },
+  {
+   "id": "bykaskaexe",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 5,
+   "health": 2000,
+   "speed": 0.15,
+   "families": [
+    "monster"
+   ],
+   "attack": 5,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "irongolem",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 150,
+   "ranged": {
+    "projectile": "wither_skull",
+    "interval_min": 1,
+    "interval_max": 3,
+    "radius": 15
+   },
+   "spawn_entity": {
+    "id": "slepper",
+    "wait_min": 45,
+    "wait_max": 45,
+    "count": 4,
+    "single_use": false
+   },
+   "xp": 5000.0,
+   "loot": "bykaskaexe"
+  },
+  {
+   "id": "bykaskafly",
+   "width": 4.02,
+   "height": 4.0,
+   "scale": 1,
+   "health": 50,
+   "speed": 0.03,
+   "families": [
+    "player"
+   ],
+   "follow_range": 64,
+   "swim": true,
+   "fire_immune": true,
+   "flying": true,
+   "hurt_by": true,
+   "targets": [
+    "monster"
+   ],
+   "target_must_see": true,
+   "target_radius": 0.0,
+   "ranged": {
+    "projectile": "fireball",
+    "interval_min": 1,
+    "interval_max": 3,
+    "radius": 64
+   },
+   "xp": 5.0,
+   "loot": null
+  },
+  {
+   "id": "bykaskafly3",
+   "width": 4.02,
+   "height": 4.0,
+   "scale": 1,
+   "health": 50,
+   "speed": 0.03,
+   "families": [
+    "player"
+   ],
+   "follow_range": 64,
+   "swim": true,
+   "fire_immune": true,
+   "flying": true,
+   "hurt_by": true,
+   "targets": [
+    "monster"
+   ],
+   "target_must_see": true,
+   "target_radius": 0.0,
+   "ranged": {
+    "projectile": "fireball",
+    "interval_min": 1,
+    "interval_max": 3,
+    "radius": 64
+   },
+   "spawn_entity": {
+    "id": "bykaska",
+    "wait_min": 1,
+    "wait_max": 1,
+    "count": 2,
+    "single_use": true
+   },
+   "xp": 5.0,
+   "loot": null
+  },
+  {
+   "id": "bykaskaflyangry",
+   "width": 4.02,
+   "height": 4.0,
+   "scale": 1,
+   "health": 35,
+   "speed": 0.03,
+   "families": [
+    "monster"
+   ],
+   "follow_range": 64,
+   "swim": true,
+   "fire_immune": true,
+   "flying": true,
+   "hurt_by": true,
+   "targets": [
+    "player"
+   ],
+   "target_must_see": true,
+   "target_radius": 0.0,
+   "ranged": {
+    "projectile": "fireball",
+    "interval_min": 1,
+    "interval_max": 3,
+    "radius": 80
+   },
+   "spawn_entity": {
+    "id": "bykaskadobriden",
+    "wait_min": 0.9,
+    "wait_max": 0.9,
+    "count": 4,
+    "single_use": true
+   },
+   "xp": 5.0,
+   "loot": null
+  },
+  {
+   "id": "bykaskagum",
+   "width": 0.9,
+   "height": 2.9,
+   "scale": 1.2,
+   "health": 350,
+   "speed": 0.3,
+   "families": [
+    "player"
+   ],
+   "attack": 50,
+   "follow_range": 30,
+   "knockback_resistance": 1.0,
+   "swim": true,
+   "fire_immune": true,
+   "stroll": true,
+   "look_around": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "monster"
+   ],
+   "target_must_see": false,
+   "target_radius": 25,
+   "xp": 5.0,
+   "loot": null
+  },
+  {
+   "id": "bykaskapevobitmosh",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 25,
+   "speed": 0.19,
+   "families": [
+    "monster"
+   ],
+   "attack": 3,
+   "break_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "bykaskabandit",
+    "chigan",
+    "irongolem",
+    "nigger",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 25,
+   "xp": 10.0,
+   "loot": "bykaskapevobitmosh",
+   "equipment": [
+    [
+     {
+      "item": "minecraft:air",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:bamboo",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:shield",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:stone_axe",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:stone_pickaxe",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:stone_sword",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:wooden_axe",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:wooden_pickaxe",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:wooden_sword",
+      "weight": 1
+     }
+    ],
+    [
+     {
+      "item": "minecraft:air",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:leather_helmet",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "bykaskaprorab",
+   "width": 0.6,
+   "height": 1.8,
+   "scale": 1,
+   "health": 35,
+   "speed": 0.16,
+   "families": [
+    "player"
+   ],
+   "attack": 3,
+   "swim": true,
+   "panic": true,
+   "open_doors": true,
+   "stroll": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "bykaskabandit",
+    "chigan",
+    "monster",
+    "vex",
+    "zombie_pigman",
+    "zombie_villager"
+   ],
+   "target_must_see": false,
+   "target_radius": 25,
+   "spawn_entity": {
+    "id": "bukaskagastrobiter",
+    "wait_min": 1,
+    "wait_max": 1,
+    "count": 6,
+    "single_use": true
+   },
+   "xp": 35.0,
+   "loot": "bykaskaprorab",
+   "equipment": [
+    [
+     {
+      "item": null,
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "bykaskaraper",
+   "width": 0.6,
+   "height": 1.9,
+   "scale": 1,
+   "health": 50,
+   "speed": 0.25,
+   "families": [
+    "bogatiy",
+    "player"
+   ],
+   "attack": 3,
+   "fire_immune": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "monster",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": true,
+   "target_radius": 25.0,
+   "xp": 5.0,
+   "loot": "bykaskaraper"
+  },
+  {
+   "id": "bykaskaturel",
+   "width": 0.6,
+   "height": 1.95,
+   "scale": 1,
+   "health": 45,
+   "speed": 0.0,
+   "families": [
+    "player"
+   ],
+   "fire_immune": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "targets": [
+    "baby_turtle",
+    "bykaskabandit",
+    "chigan",
+    "irongolem",
+    "monster",
+    "nigger"
+   ],
+   "target_must_see": false,
+   "target_radius": 100,
+   "avoid": {
+    "families": [
+     "wolf"
+    ],
+    "dist": 6,
+    "walk": 1,
+    "sprint": 1.2
+   },
+   "ranged": {
+    "projectile": "fireball",
+    "interval_min": 1,
+    "interval_max": 3,
+    "radius": 15
+   },
+   "xp": 25.0,
+   "loot": "bykaskaturel"
+  },
+  {
+   "id": "byksskaeater",
+   "width": 1.95,
+   "height": 2.2,
+   "scale": 2.5,
+   "health": 300,
+   "speed": 0.4,
+   "families": [
+    "monster",
+    "ravager",
+    "mob"
+   ],
+   "attack": 30,
+   "follow_range": 64,
+   "knockback_resistance": 0.75,
+   "stroll": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "break_blocks": [
+    "cobblestone",
+    "infested_stone",
+    "infested_cobblestone",
+    "oak_planks",
+    "spruce_planks",
+    "birch_planks",
+    "jungle_planks",
+    "acacia_planks",
+    "stone"
+   ],
+   "melee": true,
+   "targets": [
+    "irongolem",
+    "player",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": true,
+   "target_radius": 16.0,
+   "xp": 20.0,
+   "loot": null
+  },
+  {
+   "id": "bylasslalapartaheyl",
+   "width": 0.6,
+   "height": 1.9,
+   "scale": 1,
+   "health": 20,
+   "speed": 0.23,
+   "families": [
+    "monster",
+    "parazit"
+   ],
+   "attack": 17,
+   "leap": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "player",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": true,
+   "target_radius": 25.0,
+   "xp": 5.0,
+   "loot": "bylasslalapartaheyl"
+  },
+  {
+   "id": "chigan1",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 20,
+   "speed": 0.23,
+   "families": [
+    "chigan"
+   ],
+   "attack": 3,
+   "break_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "irongolem",
+    "monster",
+    "player",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 25,
+   "xp": 10.0,
+   "loot": "chigan1",
+   "equipment": [
+    [
+     {
+      "item": null,
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "chigancjyibaron",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 30,
+   "speed": 0.21,
+   "families": [
+    "chigan"
+   ],
+   "attack": 4,
+   "break_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "irongolem",
+    "monster",
+    "nigger",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 25,
+   "spawn_entity": {
+    "id": "hhhjjiiijkkkjvfs",
+    "wait_min": 1,
+    "wait_max": 1,
+    "count": 1,
+    "single_use": true
+   },
+   "xp": 30.0,
+   "loot": "chigancjyibaron",
+   "equipment": [
+    [
+     {
+      "item": null,
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "chihanmetatel",
+   "width": 0.6,
+   "height": 1.95,
+   "scale": 1,
+   "health": 20,
+   "speed": 0.22,
+   "families": [
+    "chigan"
+   ],
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "targets": [
+    "baby_turtle",
+    "irongolem",
+    "monster",
+    "nigger",
+    "player"
+   ],
+   "target_must_see": false,
+   "target_radius": 0.0,
+   "avoid": {
+    "families": [
+     "wolf"
+    ],
+    "dist": 6,
+    "walk": 1,
+    "sprint": 1.2
+   },
+   "ranged": {
+    "projectile": "fireball",
+    "interval_min": 1,
+    "interval_max": 3,
+    "radius": 15
+   },
+   "spawn_entity": {
+    "id": "chigan1",
+    "wait_min": 1,
+    "wait_max": 1,
+    "count": 2,
+    "single_use": true
+   },
+   "area_attack": {
+    "range": 1.0,
+    "damage": 1
+   },
+   "xp": 20.0,
+   "loot": "chihanmetatel",
+   "equipment": [
+    [
+     {
+      "item": null,
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "cyber_bykaska2033",
+   "width": 0.6,
+   "height": 1.9,
+   "scale": 1,
+   "health": 60,
+   "speed": 0.3,
+   "families": [
+    "zombie",
+    "undead",
+    "monster",
+    "mob"
+   ],
+   "attack": 4,
+   "fire_immune": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "irongolem",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": true,
+   "target_radius": 25.0,
+   "ranged": {
+    "projectile": "fireball",
+    "interval_min": 1,
+    "interval_max": 3,
+    "radius": 15
+   },
+   "teleport": true,
+   "xp": 5.0,
+   "loot": null
+  },
+  {
+   "id": "dingle",
+   "width": 0.6,
+   "height": 1.8,
+   "scale": 1,
+   "health": 50,
+   "speed": 0.21,
+   "families": [
+    "player"
+   ],
+   "attack": 4,
+   "swim": true,
+   "open_doors": true,
+   "stroll": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "monster"
+   ],
+   "target_must_see": false,
+   "target_radius": 25,
+   "xp": 10.0,
+   "loot": "dingle"
+  },
+  {
+   "id": "doistorikstrelok",
+   "width": 0.6,
+   "height": 1.95,
+   "scale": 1,
+   "health": 20,
+   "speed": 0.22,
+   "families": [
+    "monster"
+   ],
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "targets": [
+    "baby_turtle",
+    "irongolem",
+    "player"
+   ],
+   "target_must_see": false,
+   "target_radius": 25.0,
+   "ranged": {
+    "projectile": "fireball",
+    "interval_min": 1,
+    "interval_max": 3,
+    "radius": 15
+   },
+   "xp": 20.0,
+   "loot": "doistorikstrelok",
+   "equipment": [
+    [
+     {
+      "item": "minecraft:air",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:bamboo",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:bow",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:carrot_on_a_stick",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:fishing_rod",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:warped_fungus_on_a_stick",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "glist",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 3,
+   "health": 180,
+   "speed": 0.14,
+   "families": [
+    "player"
+   ],
+   "attack": 15,
+   "break_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "bykaskabandit",
+    "chigan",
+    "monster",
+    "nigger",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 150,
+   "xp": 180.0,
+   "loot": "glist"
+  },
+  {
+   "id": "hhhjjiiijkkkjvfs",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 25,
+   "speed": 0.23,
+   "families": [
+    "chigan"
+   ],
+   "attack": 3,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "irongolem",
+    "monster",
+    "nigger",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 25,
+   "spawn_entity": {
+    "id": "chihanmetatel",
+    "wait_min": 1,
+    "wait_max": 1,
+    "count": 2,
+    "single_use": true
+   },
+   "xp": 20.0,
+   "loot": "hhhjjiiijkkkjvfs",
+   "equipment": [
+    [
+     {
+      "item": null,
+      "weight": 1
+     },
+     {
+      "item": null,
+      "weight": 1
+     },
+     {
+      "item": "minecraft:golden_shovel",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "imperator",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 80,
+   "speed": 0.23,
+   "families": [
+    "player"
+   ],
+   "attack": 5,
+   "break_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "bykaskabandit",
+    "chigan",
+    "monster",
+    "nigger",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 100,
+   "spawn_entity": {
+    "id": "voin",
+    "wait_min": 1,
+    "wait_max": 1,
+    "count": 10,
+    "single_use": true
+   },
+   "xp": 100.0,
+   "loot": "imperator",
+   "equipment": [
+    [
+     {
+      "item": "minecraft:diamond_sword",
+      "weight": 1
+     }
+    ],
+    [
+     {
+      "item": "minecraft:air",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:diamond_boots",
+      "weight": 1
+     }
+    ],
+    [
+     {
+      "item": "minecraft:air",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:diamond_chestplate",
+      "weight": 1
+     }
+    ],
+    [
+     {
+      "item": "minecraft:air",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:diamond_leggings",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "infectdjdj",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 8,
+   "speed": 0.32,
+   "families": [
+    "monster"
+   ],
+   "attack": 2,
+   "break_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "bykaskabandit",
+    "chigan",
+    "irongolem",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 100,
+   "xp": 8.0,
+   "loot": "infectdjdj",
+   "equipment": [
+    [
+     {
+      "item": "minecraft:wooden_hoe",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "kingbykashek",
+   "width": 0.6,
+   "height": 1.8,
+   "scale": 1,
+   "health": 80,
+   "speed": 0.25,
+   "families": [
+    "player"
+   ],
+   "attack": 5,
+   "stroll": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "bykaskabandit",
+    "chigan",
+    "monster",
+    "nigger",
+    "vex",
+    "zombie_pigman",
+    "zombie_villager"
+   ],
+   "target_must_see": false,
+   "target_radius": 80,
+   "xp": 100.0,
+   "loot": "kingbykashek",
+   "equipment": [
+    [
+     {
+      "item": "minecraft:golden_sword",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "kirieski",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 5,
+   "speed": 0.28,
+   "families": [
+    "monster"
+   ],
+   "attack": 2,
+   "break_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "bykaskabandit",
+    "chigan",
+    "irongolem",
+    "nigger",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 100,
+   "xp": 2.0,
+   "loot": "kirieski"
+  },
+  {
+   "id": "ktoto",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 15,
+   "speed": 0.15,
+   "families": [
+    "monster"
+   ],
+   "attack": 3,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "bykaskabandit",
+    "chigan",
+    "irongolem",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 100,
+   "xp": 10.0,
+   "loot": null,
+   "equipment": [
+    [
+     {
+      "item": "minecraft:wooden_hoe",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "limonad",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 2,
+   "health": 60,
+   "speed": 0.28,
+   "families": [
+    "monster"
+   ],
+   "attack": 2,
+   "panic": true,
+   "break_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "chigan",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 100,
+   "avoid": {
+    "families": [
+     "mob",
+     "player"
+    ],
+    "dist": 6,
+    "walk": 1,
+    "sprint": 1.2
+   },
+   "spawn_entity": {
+    "id": "bykaskadobriden",
+    "wait_min": 8,
+    "wait_max": 8,
+    "count": 1,
+    "single_use": false
+   },
+   "xp": 50.0,
+   "loot": "limonad"
+  },
+  {
+   "id": "lord",
+   "width": 0.6,
+   "height": 1.8,
+   "scale": 3,
+   "health": 150,
+   "speed": 0.12,
+   "families": [
+    "monster"
+   ],
+   "attack": 2,
+   "knockback_resistance": 5.0,
+   "swim": true,
+   "panic": true,
+   "open_doors": true,
+   "stroll": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "bykaskabandit",
+    "chigan",
+    "illager",
+    "nigger",
+    "player",
+    "vex",
+    "zombie_pigman",
+    "zombie_villager"
+   ],
+   "target_must_see": false,
+   "target_radius": 100,
+   "avoid": {
+    "families": [
+     "illager",
+     "vex",
+     "zombie",
+     "zombie_pigman",
+     "zombie_villager"
+    ],
+    "dist": 6,
+    "walk": 1,
+    "sprint": 1.2
+   },
+   "ranged": {
+    "projectile": "fireball",
+    "interval_min": 1,
+    "interval_max": 1,
+    "radius": 80
+   },
+   "spawn_entity": {
+    "id": "mutantbeee",
+    "wait_min": 1,
+    "wait_max": 1,
+    "count": 4,
+    "single_use": true
+   },
+   "xp": 100.0,
+   "loot": "lord",
+   "equipment": [
+    [
+     {
+      "item": "minecraft:blaze_rod",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "lrishisnsmsk",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 2,
+   "health": 115,
+   "speed": 0.18,
+   "families": [
+    "player"
+   ],
+   "attack": 4,
+   "break_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "bykaskabandit",
+    "chigan",
+    "irongolem",
+    "monster",
+    "nigger",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 100,
+   "spawn_entity": {
+    "id": "bykaska",
+    "wait_min": 14,
+    "wait_max": 14,
+    "count": 3,
+    "single_use": false
+   },
+   "xp": 50.0,
+   "loot": null,
+   "equipment": [
+    [
+     {
+      "item": "minecraft:blaze_rod",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "lvl2",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1.5,
+   "health": 50,
+   "speed": 0.23,
+   "families": [
+    "player"
+   ],
+   "attack": 6,
+   "break_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "bykaskabandit",
+    "chigan",
+    "monster",
+    "nigger",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 100,
+   "xp": 25.0,
+   "loot": "lvl2",
+   "equipment": [
+    [
+     {
+      "item": "minecraft:air",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:bone",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "madmadmad",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 45,
+   "speed": 0.35,
+   "families": [
+    "monster"
+   ],
+   "attack": 6,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "bykaskabandit",
+    "chigan",
+    "irongolem",
+    "nigger",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 100,
+   "xp": 50.0,
+   "loot": "madmadmad",
+   "equipment": [
+    [
+     {
+      "item": "minecraft:iron_hoe",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "makdo",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 15,
+   "speed": 0.24,
+   "families": [
+    "player"
+   ],
+   "attack": 3,
+   "break_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "bykaskabandit",
+    "chigan",
+    "irongolem",
+    "monster",
+    "nigger",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 100,
+   "xp": 10.0,
+   "loot": "makdo",
+   "equipment": [
+    [
+     {
+      "item": "minecraft:golden_sword",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "maniakybiak",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 19,
+   "speed": 0.5,
+   "families": [
+    "monster"
+   ],
+   "attack": 5,
+   "break_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "bykaskabandit",
+    "chigan",
+    "irongolem",
+    "nigger",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 188,
+   "xp": 10.0,
+   "loot": null,
+   "equipment": [
+    [
+     {
+      "item": "minecraft:diamond_hoe",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:iron_axe",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:iron_hoe",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:iron_sword",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "mutantbeee",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 20,
+   "speed": 0.23,
+   "families": [
+    "monster"
+   ],
+   "attack": 2,
+   "break_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "bykaskabandit",
+    "chigan",
+    "irongolem",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 100,
+   "ranged": {
+    "projectile": "fireball",
+    "interval_min": 1,
+    "interval_max": 3,
+    "radius": 80
+   },
+   "xp": 20.0,
+   "loot": "mutantbeee",
+   "equipment": [
+    [
+     {
+      "item": "minecraft:trident",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "mutantexe",
+   "width": 1.4,
+   "height": 0.9,
+   "scale": 1.1,
+   "health": 25,
+   "speed": 0.41,
+   "families": [
+    "spider",
+    "monster"
+   ],
+   "attack": 2,
+   "swim": true,
+   "leap": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "bykaskabandit",
+    "chigan",
+    "illager",
+    "player",
+    "vex",
+    "zombie_pigman",
+    "zombie_villager"
+   ],
+   "target_must_see": false,
+   "target_radius": 180,
+   "xp": 10.0,
+   "loot": "mutantexe"
+  },
+  {
+   "id": "niggrrertrerrr",
+   "width": 0.6,
+   "height": 1.8,
+   "scale": 1,
+   "health": 20,
+   "speed": 0.21,
+   "families": [
+    "nigger"
+   ],
+   "swim": true,
+   "panic": true,
+   "stroll": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "targets": [
+    "chigan",
+    "illager",
+    "player",
+    "vex",
+    "zombie_pigman",
+    "zombie_villager"
+   ],
+   "target_must_see": false,
+   "target_radius": 25,
+   "ranged": {
+    "projectile": "fireball",
+    "interval_min": 1,
+    "interval_max": 3,
+    "radius": 15
+   },
+   "spawn_entity": {
+    "id": "blacknigaa",
+    "wait_min": 1,
+    "wait_max": 1,
+    "count": 2,
+    "single_use": true
+   },
+   "xp": 10.0,
+   "loot": "niggrrertrerrr"
+  },
+  {
+   "id": "peredoz",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 25,
+   "speed": 0.21,
+   "families": [
+    "monster"
+   ],
+   "attack": 4,
+   "break_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "bykaskabandit",
+    "chigan",
+    "irongolem",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 120,
+   "ranged": {
+    "projectile": "fireball",
+    "interval_min": 1,
+    "interval_max": 3,
+    "radius": 20
+   },
+   "xp": 25.0,
+   "loot": "peredoz"
+  },
+  {
+   "id": "pherustorik",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 23,
+   "speed": 0.21,
+   "families": [
+    "monster"
+   ],
+   "attack": 3,
+   "break_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "break_blocks": [
+    "cobblestone",
+    "oak_log",
+    "spruce_log",
+    "birch_log",
+    "jungle_log",
+    "acacia_log",
+    "dark_oak_log",
+    "planks",
+    "spruce_door",
+    "warped_door",
+    "wooden_door",
+    "bamboo_door",
+    "cherry_door",
+    "mangrove_door",
+    "bamboo_planks",
+    "cherry_planks"
+   ],
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "bykaskabandit",
+    "chigan",
+    "irongolem",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 25,
+   "xp": 25.0,
+   "loot": "pherustorik",
+   "equipment": [
+    [
+     {
+      "item": "minecraft:air",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:bone",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:flint",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:stick",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:stone_hoe",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:stone_shovel",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:wooden_axe",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:wooden_hoe",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:wooden_shovel",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:brush",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "rodger",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 2,
+   "health": 65,
+   "speed": 0.14,
+   "families": [
+    "monster"
+   ],
+   "attack": 2,
+   "break_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "bykaskabandit",
+    "chigan",
+    "irongolem",
+    "nigger",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 100,
+   "ranged": {
+    "projectile": "fireball",
+    "interval_min": 1,
+    "interval_max": 4,
+    "radius": 5
+   },
+   "xp": 38.0,
+   "loot": "rodger"
+  },
+  {
+   "id": "rosliybandit",
+   "width": 0.6,
+   "height": 1.9,
+   "scale": 1.1,
+   "health": 45,
+   "speed": 0.2,
+   "families": [
+    "monster"
+   ],
+   "attack": 4,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "irongolem",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 25.0,
+   "xp": 5.0,
+   "loot": "rosliybandit",
+   "equipment": [
+    [
+     {
+      "item": "minecraft:air",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:diamond_axe",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:diamond_sword",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:iron_axe",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:iron_sword",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:trident",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:mace",
+      "weight": 1
+     }
+    ],
+    [
+     {
+      "item": "minecraft:air",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:diamond_helmet",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:iron_helmet",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:turtle_helmet",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "silverfish",
+   "width": 0.4,
+   "height": 0.3,
+   "scale": 1,
+   "health": 8,
+   "speed": 0.25,
+   "families": [
+    "silverfish",
+    "monster",
+    "lightweight",
+    "mob",
+    "arthropod"
+   ],
+   "attack": 1,
+   "swim": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "irongolem",
+    "player",
+    "snowgolem"
+   ],
+   "target_must_see": false,
+   "target_radius": 0.0,
+   "xp": 5.0,
+   "loot": null
+  },
+  {
+   "id": "simple_carbykaska",
+   "width": 0.5,
+   "height": 0.9,
+   "scale": 1,
+   "health": 50,
+   "speed": 0.25,
+   "families": [
+    "simple_car"
+   ],
+   "fire_immune": true,
+   "xp": 10.0,
+   "vehicle": true
+  },
+  {
+   "id": "simple_carbykaskabantit",
+   "width": 0.5,
+   "height": 0.9,
+   "scale": 1,
+   "health": 50,
+   "speed": 0.25,
+   "families": [
+    "simple_car"
+   ],
+   "fire_immune": true,
+   "xp": 10.0,
+   "vehicle": true
+  },
+  {
+   "id": "skienxe",
+   "width": 0.6,
+   "height": 1.9,
+   "scale": 1,
+   "health": 20,
+   "speed": 0.5,
+   "families": [
+    "villager",
+    "librarian",
+    "mob"
+   ],
+   "swim": true,
+   "panic": true,
+   "open_doors": true,
+   "stroll": true,
+   "look_at_player": true,
+   "can_climb": true,
+   "avoid": {
+    "families": [
+     "illager",
+     "vex",
+     "zombie",
+     "zombie_villager"
+    ],
+    "dist": 6,
+    "walk": 1,
+    "sprint": 1.2
+   },
+   "xp": 10.0
+  },
+  {
+   "id": "slepper",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 15,
+   "speed": 0.15,
+   "families": [
+    "monster"
+   ],
+   "attack": 3,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "bykaskabandit",
+    "chigan",
+    "irongolem",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 100,
+   "xp": 10.0,
+   "loot": null,
+   "equipment": [
+    [
+     {
+      "item": "minecraft:wooden_hoe",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "swampmonster",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 45,
+   "speed": 0.12,
+   "families": [
+    "zombie",
+    "undead",
+    "monster"
+   ],
+   "attack": 5,
+   "flee_sun": true,
+   "break_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "irongolem",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 25,
+   "xp": 20.0,
+   "loot": "swampmonster"
+  },
+  {
+   "id": "syhary",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 2,
+   "health": 75,
+   "speed": 0.12,
+   "families": [
+    "monster"
+   ],
+   "attack": 3,
+   "break_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "bykaskabandit",
+    "chigan",
+    "irongolem",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 100,
+   "spawn_entity": {
+    "id": "kirieski",
+    "wait_min": 15,
+    "wait_max": 15,
+    "count": 4,
+    "single_use": false
+   },
+   "xp": 50.0,
+   "loot": "syhary"
+  },
+  {
+   "id": "terrorolist",
+   "width": 0.6,
+   "height": 1.95,
+   "scale": 1,
+   "health": 45,
+   "speed": 0.22,
+   "families": [
+    "skeleton",
+    "player"
+   ],
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "targets": [
+    "baby_turtle",
+    "bykaskabandit",
+    "chigan",
+    "irongolem",
+    "monster",
+    "nigger"
+   ],
+   "target_must_see": false,
+   "target_radius": 100,
+   "avoid": {
+    "families": [
+     "wolf"
+    ],
+    "dist": 6,
+    "walk": 1,
+    "sprint": 1.2
+   },
+   "ranged": {
+    "projectile": "fireball",
+    "interval_min": 1,
+    "interval_max": 3,
+    "radius": 15
+   },
+   "xp": 20.0,
+   "loot": "terrorolist",
+   "equipment": [
+    [
+     {
+      "item": "minecraft:bow",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "torfytopets",
+   "width": 0.6,
+   "height": 1.8,
+   "scale": 1,
+   "health": 25,
+   "speed": 0.13,
+   "families": [
+    "drowned",
+    "zombie",
+    "undead",
+    "monster"
+   ],
+   "attack": 2,
+   "flee_sun": true,
+   "burns_in_daylight": true,
+   "break_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "irongolem",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 12,
+   "xp": 20.0,
+   "loot": "torfytopets"
+  },
+  {
+   "id": "voin",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1,
+   "health": 21,
+   "speed": 0.25,
+   "families": [
+    "player"
+   ],
+   "attack": 3,
+   "break_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "bykaskabandit",
+    "chigan",
+    "monster",
+    "nigger",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 100,
+   "xp": 25.0,
+   "loot": null,
+   "equipment": [
+    [
+     {
+      "item": "minecraft:air",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:chainmail_helmet",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:iron_helmet",
+      "weight": 1
+     }
+    ],
+    [
+     {
+      "item": "minecraft:air",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:iron_axe",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:iron_sword",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:shield",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:stone_axe",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:stone_sword",
+      "weight": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "yrodishe",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 3,
+   "health": 138,
+   "speed": 0.31,
+   "families": [
+    "blaze",
+    "monster",
+    "mob"
+   ],
+   "attack": 3,
+   "follow_range": 48,
+   "swim": true,
+   "fire_immune": true,
+   "stroll": true,
+   "look_around": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "bykaskabandit",
+    "monster",
+    "player"
+   ],
+   "target_must_see": false,
+   "target_radius": 0.0,
+   "xp": 10.0,
+   "loot": "yrodishe"
+  },
+  {
+   "id": "zagotovka",
+   "width": 0.5,
+   "height": 1.8,
+   "scale": 1.7,
+   "health": 85,
+   "speed": 0.17,
+   "families": [
+    "monster"
+   ],
+   "attack": 6,
+   "break_doors": true,
+   "stroll": true,
+   "look_around": true,
+   "look_at_player": true,
+   "hurt_by": true,
+   "can_climb": true,
+   "melee": true,
+   "targets": [
+    "baby_turtle",
+    "bykaskabandit",
+    "chigan",
+    "irongolem",
+    "nigger",
+    "player",
+    "snowgolem",
+    "villager",
+    "wandering_trader"
+   ],
+   "target_must_see": false,
+   "target_radius": 81,
+   "xp": 75.0,
+   "loot": "zagotovka",
+   "equipment": [
+    [
+     {
+      "item": "minecraft:air",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:bone",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:stone_sword",
+      "weight": 1
+     },
+     {
+      "item": "minecraft:wooden_shovel",
+      "weight": 1
+     }
+    ]
+   ]
+  }
+ ],
+ "projectiles": [
+  {
+   "id": "bykaskamet_bullet",
+   "damage": 20,
+   "power": 2.5,
+   "gravity": 0.05,
+   "destroy_on_hit": false,
+   "width": 0.25,
+   "height": 0.25,
+   "shoot_sound": null,
+   "effect": {
+    "effect": "hunger",
+    "ticks": 500,
+    "amp": 0
+   }
+  },
+  {
+   "id": "caaadssdergg_bullet",
+   "damage": 0,
+   "power": 0,
+   "gravity": 0,
+   "destroy_on_hit": true,
+   "width": 0.25,
+   "height": 0.25,
+   "shoot_sound": "pa_caaadssdergg_shot"
+  },
+  {
+   "id": "parilkagranata2_bullet",
+   "damage": 10,
+   "power": 2,
+   "gravity": 0.1,
+   "destroy_on_hit": false,
+   "width": 0.25,
+   "height": 0.25,
+   "shoot_sound": null
+  },
+  {
+   "id": "parilkakill_bullet",
+   "damage": 1,
+   "power": 0.2,
+   "gravity": 0,
+   "destroy_on_hit": true,
+   "width": 0.25,
+   "height": 0.25,
+   "shoot_sound": null,
+   "effect": {
+    "effect": "blindness",
+    "ticks": 200,
+    "amp": 1
+   }
+  },
+  {
+   "id": "strikeparilka_bullet",
+   "damage": 1,
+   "power": 2,
+   "gravity": 0,
+   "destroy_on_hit": false,
+   "width": 0.25,
+   "height": 0.25,
+   "shoot_sound": null,
+   "effect": {
+    "effect": "blindness",
+    "ticks": 200,
+    "amp": 0
+   }
+  }
+ ],
+ "spawn_eggs": [
+  {
+   "id": "batman",
+   "texture": null
+  },
+  {
+   "id": "bigfatnigga",
+   "texture": null
+  },
+  {
+   "id": "blacknigaa",
+   "texture": null
+  },
+  {
+   "id": "bomber",
+   "texture": "pa_bomber_spawn_egg"
+  },
+  {
+   "id": "bukaskagastrobiter",
+   "texture": "pa_bukaskagastrobiter_spawn_egg"
+  },
+  {
+   "id": "bykaksaprohisiy",
+   "texture": "pa_bykaksaprohisiy_spawn_egg"
+  },
+  {
+   "id": "bykaska",
+   "texture": "pa_bykaska_spawn_egg"
+  },
+  {
+   "id": "bykaskaalkaeh",
+   "texture": "pa_bykaskaalkaeh_spawn_egg"
+  },
+  {
+   "id": "bykaskabanditranger",
+   "texture": "pa_bykaskabanditranger_spawn_egg"
+  },
+  {
+   "id": "bykaskabangit",
+   "texture": "pa_bykaskabangit_spawn_egg"
+  },
+  {
+   "id": "bykaskabariga",
+   "texture": "pa_bykaskabariga_spawn_egg"
+  },
+  {
+   "id": "bykaskabogach",
+   "texture": "pa_bykaskabogach_spawn_egg"
+  },
+  {
+   "id": "bykaskabomj",
+   "texture": "pa_bykaskabomj_spawn_egg"
+  },
+  {
+   "id": "bykaskabomj22",
+   "texture": "pa_bykaskabomj22_spawn_egg"
+  },
+  {
+   "id": "bykaskacorpse",
+   "texture": "pa_bykaskacorpse_spawn_egg"
+  },
+  {
+   "id": "bykaskadobriden",
+   "texture": "pa_bykaskadobriden_spawn_egg"
+  },
+  {
+   "id": "bykaskadoctor",
+   "texture": "pa_bykaskadoctor_spawn_egg"
+  },
+  {
+   "id": "bykaskaexe",
+   "texture": "pa_bykaskaexe_spawn_egg"
+  },
+  {
+   "id": "bykaskafly",
+   "texture": "pa_bykaskafly_spawn_egg"
+  },
+  {
+   "id": "bykaskafly3",
+   "texture": "pa_bykaskafly3_spawn_egg"
+  },
+  {
+   "id": "bykaskaflyangry",
+   "texture": "pa_bykaskaflyangry_spawn_egg"
+  },
+  {
+   "id": "bykaskagum",
+   "texture": "pa_bykaskagum_spawn_egg"
+  },
+  {
+   "id": "bykaskapevobitmosh",
+   "texture": "pa_bykaskapevobitmosh_spawn_egg"
+  },
+  {
+   "id": "bykaskaprorab",
+   "texture": "pa_bykaskaprorab_spawn_egg"
+  },
+  {
+   "id": "bykaskaraper",
+   "texture": "pa_bykaskaraper_spawn_egg"
+  },
+  {
+   "id": "bykaskaturel",
+   "texture": "pa_bykaskaturel_spawn_egg"
+  },
+  {
+   "id": "byksskaeater",
+   "texture": "pa_byksskaeater_spawn_egg"
+  },
+  {
+   "id": "bylasslalapartaheyl",
+   "texture": "pa_bylasslalapartaheyl_spawn_egg"
+  },
+  {
+   "id": "chigan1",
+   "texture": null
+  },
+  {
+   "id": "chigancjyibaron",
+   "texture": null
+  },
+  {
+   "id": "chihanmetatel",
+   "texture": null
+  },
+  {
+   "id": "cyber_bykaska2033",
+   "texture": "pa_cyber_bykaska2033_spawn_egg"
+  },
+  {
+   "id": "dingle",
+   "texture": "pa_dingle_spawn_egg"
+  },
+  {
+   "id": "doistorikstrelok",
+   "texture": "pa_doistorikstrelok_spawn_egg"
+  },
+  {
+   "id": "glist",
+   "texture": "pa_glist_spawn_egg"
+  },
+  {
+   "id": "hhhjjiiijkkkjvfs",
+   "texture": null
+  },
+  {
+   "id": "infectdjdj",
+   "texture": "pa_infectdjdj_spawn_egg"
+  },
+  {
+   "id": "kingbykashek",
+   "texture": "pa_kingbykashek_spawn_egg"
+  },
+  {
+   "id": "kirieski",
+   "texture": "pa_kirieski_spawn_egg"
+  },
+  {
+   "id": "ktoto",
+   "texture": "pa_ktoto_spawn_egg"
+  },
+  {
+   "id": "limonad",
+   "texture": "pa_limonad_spawn_egg"
+  },
+  {
+   "id": "lord",
+   "texture": "pa_lord_spawn_egg"
+  },
+  {
+   "id": "lrishisnsmsk",
+   "texture": "pa_lrishisnsmsk_spawn_egg"
+  },
+  {
+   "id": "lvl2",
+   "texture": "pa_lvl2_spawn_egg"
+  },
+  {
+   "id": "madmadmad",
+   "texture": "pa_madmadmad_spawn_egg"
+  },
+  {
+   "id": "makdo",
+   "texture": "pa_makdo_spawn_egg"
+  },
+  {
+   "id": "maniakybiak",
+   "texture": "pa_maniakybiak_spawn_egg"
+  },
+  {
+   "id": "mutantbeee",
+   "texture": "pa_mutantbeee_spawn_egg"
+  },
+  {
+   "id": "mutantexe",
+   "texture": "pa_mutantexe_spawn_egg"
+  },
+  {
+   "id": "niggrrertrerrr",
+   "texture": null
+  },
+  {
+   "id": "peredoz",
+   "texture": "pa_peredoz_spawn_egg"
+  },
+  {
+   "id": "pherustorik",
+   "texture": "pa_pherustorik_spawn_egg"
+  },
+  {
+   "id": "rodger",
+   "texture": "pa_rodger_spawn_egg"
+  },
+  {
+   "id": "rosliybandit",
+   "texture": "pa_rosliybandit_spawn_egg"
+  },
+  {
+   "id": "silverfish",
+   "texture": null
+  },
+  {
+   "id": "simple_carbykaska",
+   "texture": null
+  },
+  {
+   "id": "simple_carbykaskabantit",
+   "texture": null
+  },
+  {
+   "id": "skienxe",
+   "texture": "pa_skienxe_spawn_egg"
+  },
+  {
+   "id": "slepper",
+   "texture": "pa_slepper_spawn_egg"
+  },
+  {
+   "id": "swampmonster",
+   "texture": null
+  },
+  {
+   "id": "syhary",
+   "texture": "pa_syhary_spawn_egg"
+  },
+  {
+   "id": "terrorolist",
+   "texture": "pa_terrorolist_spawn_egg"
+  },
+  {
+   "id": "torfytopets",
+   "texture": null
+  },
+  {
+   "id": "voin",
+   "texture": "pa_voin_spawn_egg"
+  },
+  {
+   "id": "yrodishe",
+   "texture": null
+  },
+  {
+   "id": "zagotovka",
+   "texture": "pa_zagotovka_spawn_egg"
+  }
+ ],
+ "spawns": [
+  {
+   "id": "torfytopets",
+   "weight": 15,
+   "min": 1,
+   "max": 4,
+   "biomes": [
+    "swamp",
+    "mangrove_swamp"
+   ],
+   "category": "monster",
+   "max_light": 7.0
+  },
+  {
+   "id": "swampmonster",
+   "weight": 2,
+   "min": 1,
+   "max": 2,
+   "biomes": [
+    "swamp",
+    "mangrove_swamp"
+   ],
+   "category": "monster",
+   "max_light": 7.0
+  },
+  {
+   "id": "bykaskabogach",
+   "weight": 25,
+   "min": 1,
+   "max": 4,
+   "biomes": [
+    "plains"
+   ],
+   "category": "monster",
+   "max_light": 15.0
+  }
+ ]
+}

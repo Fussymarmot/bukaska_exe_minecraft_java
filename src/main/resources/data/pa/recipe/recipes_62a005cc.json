@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " A ",
+  "BAC",
+  " A "
+ ],
+ "key": {
+  "A": "minecraft:white_wool",
+  "B": "minecraft:spider_eye",
+  "C": "minecraft:fermented_spider_eye"
+ },
+ "result": {
+  "id": "pa:lrishisnsmsk_spawn_egg",
+  "count": 1
+ }
+}

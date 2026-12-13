@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "A",
+  "B"
+ ],
+ "key": {
+  "A": "minecraft:arrow",
+  "B": "minecraft:white_wool"
+ },
+ "result": {
+  "id": "pa:terrorolist_spawn_egg",
+  "count": 1
+ }
+}

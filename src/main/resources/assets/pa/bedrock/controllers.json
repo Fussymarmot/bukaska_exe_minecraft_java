@@ -1,0 +1,3082 @@
+{
+ "controller.animation.pa_chigancjyibaron.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_chigancjyibaron.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskaraper.attack": {
+  "states": {
+   "attacking": {
+    "animations": [
+     "attack.rotations"
+    ],
+    "transitions": [
+     {
+      "default": "variable.attack_time < 0.0"
+     }
+    ]
+   },
+   "default": {
+    "transitions": [
+     {
+      "attacking": "variable.attack_time >= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskaraper.bob": {
+  "states": {
+   "default": {
+    "animations": [
+     "bob"
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskaraper.bow_and_arrow": {
+  "states": {
+   "bow_and_arrow": {
+    "animations": [
+     "bow_and_arrow"
+    ],
+    "transitions": [
+     {
+      "default": "!query.has_target"
+     }
+    ]
+   },
+   "default": {
+    "transitions": [
+     {
+      "bow_and_arrow": "query.has_target"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskaraper.brandish_spear": {
+  "states": {
+   "brandish_spear": {
+    "animations": [
+     "brandish_spear"
+    ],
+    "transitions": [
+     {
+      "default": "!variable.is_brandishing_spear"
+     }
+    ]
+   },
+   "default": {
+    "transitions": [
+     {
+      "brandish_spear": "variable.is_brandishing_spear"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskaraper.charging": {
+  "states": {
+   "charging": {
+    "animations": [
+     "charging"
+    ],
+    "transitions": [
+     {
+      "default": "!query.is_charging"
+     }
+    ]
+   },
+   "default": {
+    "transitions": [
+     {
+      "charging": "query.is_charging"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskaraper.damage_nearby_mobs": {
+  "states": {
+   "damage_nearby_mobs": {
+    "animations": [
+     "damage_nearby_mobs"
+    ],
+    "transitions": [
+     {
+      "default": "!variable.damage_nearby_mobs"
+     }
+    ]
+   },
+   "default": {
+    "transitions": [
+     {
+      "damage_nearby_mobs": "variable.damage_nearby_mobs"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskaraper.look_at_target": {
+  "states": {
+   "default": {
+    "animations": [
+     "look_at_target_default"
+    ],
+    "transitions": [
+     {
+      "gliding": "query.is_gliding"
+     },
+     {
+      "swimming": "query.is_swimming || query.is_crawling"
+     }
+    ]
+   },
+   "gliding": {
+    "animations": [
+     "look_at_target_gliding"
+    ],
+    "transitions": [
+     {
+      "swimming": "query.is_swimming || query.is_crawling"
+     },
+     {
+      "default": "!query.is_gliding"
+     }
+    ]
+   },
+   "swimming": {
+    "animations": [
+     "look_at_target_swimming"
+    ],
+    "transitions": [
+     {
+      "gliding": "query.is_gliding"
+     },
+     {
+      "default": "!query.is_swimming && !query.is_crawling"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskaraper.move": {
+  "states": {
+   "default": {
+    "animations": [
+     "move"
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskaraper.riding": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "riding": "query.is_riding"
+     }
+    ]
+   },
+   "riding": {
+    "animations": [
+     "riding.arms",
+     "riding.legs"
+    ],
+    "transitions": [
+     {
+      "default": "!query.is_riding"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskaraper.sneaking": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "sneaking": "query.is_sneaking"
+     }
+    ]
+   },
+   "sneaking": {
+    "animations": [
+     "sneaking"
+    ],
+    "transitions": [
+     {
+      "default": "!query.is_sneaking"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskaraper.use_item_progress": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "use_item_progress": "( variable.use_item_interval_progress > 0.0 ) || ( variable.use_item_startup_progress > 0.0 )"
+     }
+    ]
+   },
+   "use_item_progress": {
+    "animations": [
+     "use_item_progress"
+    ],
+    "transitions": [
+     {
+      "default": "( variable.use_item_interval_progress <= 0.0 ) && ( variable.use_item_startup_progress <= 0.0 )"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskaraper.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskaraper.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_maniakybiak.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_maniakybiak.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_limonad.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_limonad.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskaexe.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskaexe.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_imperator.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_imperator.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskabogach.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskabogach.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_lrishisnsmsk.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_lrishisnsmsk.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_rodger.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_rodger.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_cyber_bykaska2033.attack": {
+  "states": {
+   "attacking": {
+    "animations": [
+     "attack.rotations"
+    ],
+    "transitions": [
+     {
+      "default": "variable.attack_time < 0.0"
+     }
+    ]
+   },
+   "default": {
+    "transitions": [
+     {
+      "attacking": "variable.attack_time >= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_cyber_bykaska2033.bob": {
+  "states": {
+   "default": {
+    "animations": [
+     "bob"
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_cyber_bykaska2033.bow_and_arrow": {
+  "states": {
+   "bow_and_arrow": {
+    "animations": [
+     "bow_and_arrow"
+    ],
+    "transitions": [
+     {
+      "default": "!query.has_target"
+     }
+    ]
+   },
+   "default": {
+    "transitions": [
+     {
+      "bow_and_arrow": "query.has_target"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_cyber_bykaska2033.brandish_spear": {
+  "states": {
+   "brandish_spear": {
+    "animations": [
+     "brandish_spear"
+    ],
+    "transitions": [
+     {
+      "default": "!variable.is_brandishing_spear"
+     }
+    ]
+   },
+   "default": {
+    "transitions": [
+     {
+      "brandish_spear": "variable.is_brandishing_spear"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_cyber_bykaska2033.charging": {
+  "states": {
+   "charging": {
+    "animations": [
+     "charging"
+    ],
+    "transitions": [
+     {
+      "default": "!query.is_charging"
+     }
+    ]
+   },
+   "default": {
+    "transitions": [
+     {
+      "charging": "query.is_charging"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_cyber_bykaska2033.damage_nearby_mobs": {
+  "states": {
+   "damage_nearby_mobs": {
+    "animations": [
+     "damage_nearby_mobs"
+    ],
+    "transitions": [
+     {
+      "default": "!variable.damage_nearby_mobs"
+     }
+    ]
+   },
+   "default": {
+    "transitions": [
+     {
+      "damage_nearby_mobs": "variable.damage_nearby_mobs"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_cyber_bykaska2033.look_at_target": {
+  "states": {
+   "default": {
+    "animations": [
+     "look_at_target_default"
+    ],
+    "transitions": [
+     {
+      "gliding": "query.is_gliding"
+     },
+     {
+      "swimming": "query.is_swimming || query.is_crawling"
+     }
+    ]
+   },
+   "gliding": {
+    "animations": [
+     "look_at_target_gliding"
+    ],
+    "transitions": [
+     {
+      "swimming": "query.is_swimming || query.is_crawling"
+     },
+     {
+      "default": "!query.is_gliding"
+     }
+    ]
+   },
+   "swimming": {
+    "animations": [
+     "look_at_target_swimming"
+    ],
+    "transitions": [
+     {
+      "gliding": "query.is_gliding"
+     },
+     {
+      "default": "!query.is_swimming && !query.is_crawling"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_cyber_bykaska2033.move": {
+  "states": {
+   "default": {
+    "animations": [
+     "move"
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_cyber_bykaska2033.riding": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "riding": "query.is_riding"
+     }
+    ]
+   },
+   "riding": {
+    "animations": [
+     "riding.arms",
+     "riding.legs"
+    ],
+    "transitions": [
+     {
+      "default": "!query.is_riding"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_cyber_bykaska2033.sneaking": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "sneaking": "query.is_sneaking"
+     }
+    ]
+   },
+   "sneaking": {
+    "animations": [
+     "sneaking"
+    ],
+    "transitions": [
+     {
+      "default": "!query.is_sneaking"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_cyber_bykaska2033.use_item_progress": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "use_item_progress": "( variable.use_item_interval_progress > 0.0 ) || ( variable.use_item_startup_progress > 0.0 )"
+     }
+    ]
+   },
+   "use_item_progress": {
+    "animations": [
+     "use_item_progress"
+    ],
+    "transitions": [
+     {
+      "default": "( variable.use_item_interval_progress <= 0.0 ) && ( variable.use_item_startup_progress <= 0.0 )"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_cyber_bykaska2033.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_cyber_bykaska2033.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bylasslalapartaheyl.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bylasslalapartaheyl.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.blaze.flame": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "flaming": "query.is_charged"
+     }
+    ]
+   },
+   "flaming": {
+    "particle_effects": [
+     {
+      "effect": "charged_flames"
+     }
+    ],
+    "transitions": [
+     {
+      "default": "!query.is_charged"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.blaze.move": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     "move",
+     "look_at_target"
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_kirieski.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_kirieski.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_pherustorik.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_pherustorik.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_slepper.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_slepper.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_voin.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_voin.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_silverfish.move": {
+  "states": {
+   "default": {
+    "animations": [
+     "move"
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_ktoto.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_ktoto.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.humanoid.look_at_target": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     "look_at_target_default"
+    ],
+    "transitions": [
+     {
+      "gliding": "query.is_gliding"
+     },
+     {
+      "swimming": "query.is_swimming || query.is_crawling"
+     }
+    ]
+   },
+   "gliding": {
+    "animations": [
+     "look_at_target_gliding"
+    ],
+    "transitions": [
+     {
+      "swimming": "query.is_swimming || query.is_crawling"
+     },
+     {
+      "default": "!query.is_gliding"
+     }
+    ]
+   },
+   "swimming": {
+    "animations": [
+     "look_at_target_swimming"
+    ],
+    "transitions": [
+     {
+      "gliding": "query.is_gliding"
+     },
+     {
+      "default": "!query.is_swimming && !query.is_crawling"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.humanoid.move": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     "move"
+    ]
+   }
+  }
+ },
+ "controller.animation.humanoid.riding": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "riding": "query.is_riding"
+     }
+    ]
+   },
+   "riding": {
+    "animations": [
+     "riding.arms",
+     "riding.legs"
+    ],
+    "transitions": [
+     {
+      "default": "!query.is_riding"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.humanoid.holding": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     "holding"
+    ]
+   }
+  }
+ },
+ "controller.animation.humanoid.brandish_spear": {
+  "initial_state": "default",
+  "states": {
+   "brandish_spear": {
+    "animations": [
+     "brandish_spear"
+    ],
+    "transitions": [
+     {
+      "default": "!variable.is_brandishing_spear"
+     }
+    ]
+   },
+   "default": {
+    "transitions": [
+     {
+      "brandish_spear": "variable.is_brandishing_spear"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.humanoid.charging": {
+  "initial_state": "default",
+  "states": {
+   "charging": {
+    "animations": [
+     "charging"
+    ],
+    "transitions": [
+     {
+      "default": "!query.is_charging"
+     }
+    ]
+   },
+   "default": {
+    "transitions": [
+     {
+      "charging": "query.is_charging"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.humanoid.attack": {
+  "initial_state": "default",
+  "states": {
+   "attacking": {
+    "animations": [
+     "attack.rotations"
+    ],
+    "transitions": [
+     {
+      "default": "variable.attack_time < 0.0"
+     }
+    ]
+   },
+   "default": {
+    "transitions": [
+     {
+      "attacking": "variable.attack_time >= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.humanoid.sneaking": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "sneaking": "query.is_sneaking"
+     }
+    ]
+   },
+   "sneaking": {
+    "animations": [
+     "sneaking"
+    ],
+    "transitions": [
+     {
+      "default": "!query.is_sneaking"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.humanoid.bob": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     "bob"
+    ]
+   }
+  }
+ },
+ "controller.animation.humanoid.damage_nearby_mobs": {
+  "initial_state": "default",
+  "states": {
+   "damage_nearby_mobs": {
+    "animations": [
+     "damage_nearby_mobs"
+    ],
+    "transitions": [
+     {
+      "default": "!variable.damage_nearby_mobs"
+     }
+    ]
+   },
+   "default": {
+    "transitions": [
+     {
+      "damage_nearby_mobs": "variable.damage_nearby_mobs"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.humanoid.bow_and_arrow": {
+  "initial_state": "default",
+  "states": {
+   "bow_and_arrow": {
+    "animations": [
+     "bow_and_arrow"
+    ],
+    "transitions": [
+     {
+      "default": "!query.has_target"
+     }
+    ]
+   },
+   "default": {
+    "transitions": [
+     {
+      "bow_and_arrow": "query.has_target"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.humanoid.swimming": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.humanoid.use_item_progress": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "use_item_progress": "( variable.use_item_interval_progress > 0.0 ) || ( variable.use_item_startup_progress > 0.0 )"
+     }
+    ]
+   },
+   "use_item_progress": {
+    "animations": [
+     "use_item_progress"
+    ],
+    "transitions": [
+     {
+      "default": "( variable.use_item_interval_progress <= 0.0 ) && ( variable.use_item_startup_progress <= 0.0 )"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.skeleton.attack": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "attack": "query.has_target && !query.facing_target_to_range_attack"
+     }
+    ]
+   },
+   "attack": {
+    "animations": [
+     "skeleton_attack"
+    ],
+    "transitions": [
+     {
+      "default": "!query.has_target || query.facing_target_to_range_attack"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskabomj.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskabomj.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.vindicator.base": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "blend_transition": 0.2,
+    "blend_via_shortest_path": true,
+    "transitions": [
+     {
+      "celebrating": "query.is_celebrating"
+     },
+     {
+      "hand_attack": "!query.is_item_equipped && variable.has_target && variable.attack_time >= 0.0"
+     },
+     {
+      "melee_attack": "query.is_item_equipped && variable.has_target && variable.attack_time >= 0.0"
+     }
+    ]
+   },
+   "hand_attack": {
+    "blend_transition": 0.2,
+    "blend_via_shortest_path": true,
+    "animations": [
+     "vindicator_hand_attack"
+    ],
+    "transitions": [
+     {
+      "default": "query.is_item_equipped || !variable.has_target || variable.attack_time < 0.0 || query.is_celebrating"
+     }
+    ]
+   },
+   "melee_attack": {
+    "blend_transition": 0.2,
+    "blend_via_shortest_path": true,
+    "animations": [
+     "vindicator_attack"
+    ],
+    "transitions": [
+     {
+      "default": "!query.is_item_equipped || !variable.has_target || variable.attack_time < 0.0 || query.is_celebrating"
+     }
+    ]
+   },
+   "celebrating": {
+    "animations": [
+     "celebrating"
+    ],
+    "blend_transition": 0.2,
+    "blend_via_shortest_path": true,
+    "transitions": [
+     {
+      "default": "!query.is_celebrating"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.vindicator.base.v1.0": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     "vindicator_base",
+     "vindicator_attack",
+     "vindicator_walk"
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_chihanmetatel.attack": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "attack": "query.has_target && !query.facing_target_to_range_attack"
+     }
+    ]
+   },
+   "attack": {
+    "animations": [
+     "skeleton_attack"
+    ],
+    "transitions": [
+     {
+      "default": "!query.has_target || query.facing_target_to_range_attack"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_byksskaeater.head_movement": {
+  "states": {
+   "biting": {
+    "animations": [
+     "biting"
+    ],
+    "transitions": [
+     {
+      "default": "query.is_delayed_attacking == 0"
+     }
+    ]
+   },
+   "default": {
+    "animations": [
+     "idle_mouth"
+    ],
+    "transitions": [
+     {
+      "roaring": "query.is_roaring == 1"
+     },
+     {
+      "biting": "query.is_delayed_attacking == 1"
+     }
+    ]
+   },
+   "roaring": {
+    "animations": [
+     "roaring"
+    ],
+    "transitions": [
+     {
+      "default": "query.is_roaring == 0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_byksskaeater.move": {
+  "states": {
+   "default": {
+    "animations": [
+     {
+      "walk": "query.modified_move_speed"
+     },
+     "look_at_target"
+    ],
+    "transitions": [
+     {
+      "stunned": "query.is_stunned == 1"
+     }
+    ]
+   },
+   "stunned": {
+    "animations": [
+     "stunned"
+    ],
+    "transitions": [
+     {
+      "default": "query.is_stunned == 0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_syhary.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_syhary.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_lvl2.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_lvl2.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.bat.move": {
+  "initial_state": "flying",
+  "states": {
+   "flying": {
+    "animations": [
+     "flying"
+    ],
+    "transitions": [
+     {
+      "resting": "query.is_resting"
+     }
+    ]
+   },
+   "resting": {
+    "animations": [
+     "resting"
+    ],
+    "transitions": [
+     {
+      "flying": "!query.is_resting"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bigfatnigga.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bigfatnigga.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskafly3.move": {
+  "states": {
+   "default": {
+    "animations": [
+     "move"
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskafly3.scale": {
+  "states": {
+   "default": {
+    "animations": [
+     "scale"
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskabangit.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskabangit.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_makdo.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_makdo.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaksaprohisiy.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaksaprohisiy.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskadobriden.head": {
+  "states": {
+   "default": {
+    "animations": [
+     "creeper_head"
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskadobriden.legs": {
+  "states": {
+   "default": {
+    "animations": [
+     "creeper_legs"
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskadobriden.swelling": {
+  "states": {
+   "default": {
+    "animations": [
+     "creeper_swelling"
+    ]
+   }
+  }
+ },
+ "controller.animation.drowned.attack.rotations": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "one_hand_attack": "query.is_item_equipped('off_hand') || variable.is_brandishing_spear"
+     }
+    ]
+   },
+   "one_hand_attack": {
+    "animations": [
+     "attack_rotations"
+    ],
+    "transitions": [
+     {
+      "default": "!query.is_item_equipped('off_hand') && !variable.is_brandishing_spear"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskaturel.attack": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "attack": "query.has_target && !query.facing_target_to_range_attack"
+     }
+    ]
+   },
+   "attack": {
+    "animations": [
+     "skeleton_attack"
+    ],
+    "transitions": [
+     {
+      "default": "!query.has_target || query.facing_target_to_range_attack"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskafly.move": {
+  "states": {
+   "default": {
+    "animations": [
+     "move"
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskafly.scale": {
+  "states": {
+   "default": {
+    "animations": [
+     "scale"
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_madmadmad.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_madmadmad.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_terrorolist.attack": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "attack": "query.has_target && !query.facing_target_to_range_attack"
+     }
+    ]
+   },
+   "attack": {
+    "animations": [
+     "skeleton_attack"
+    ],
+    "transitions": [
+     {
+      "default": "!query.has_target || query.facing_target_to_range_attack"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_zagotovka.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_zagotovka.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_rosliybandit.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_rosliybandit.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_mutantbeee.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_mutantbeee.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_glist.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_glist.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskaflyangry.move": {
+  "states": {
+   "default": {
+    "animations": [
+     "move"
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskaflyangry.scale": {
+  "states": {
+   "default": {
+    "animations": [
+     "scale"
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_mutantexe.move": {
+  "states": {
+   "default": {
+    "animations": [
+     "default_leg_pose",
+     {
+      "walk": "query.modified_move_speed"
+     },
+     "look_at_target"
+    ]
+   }
+  }
+ },
+ "controller.animation.zombie.attack_bare_hand": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.zombie.swimming": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaska.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaska.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskapevobitmosh.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskapevobitmosh.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_infectdjdj.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_infectdjdj.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_doistorikstrelok.attack": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "attack": "query.has_target && !query.facing_target_to_range_attack"
+     }
+    ]
+   },
+   "attack": {
+    "animations": [
+     "skeleton_attack"
+    ],
+    "transitions": [
+     {
+      "default": "!query.has_target || query.facing_target_to_range_attack"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_peredoz.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_peredoz.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskabanditranger.attack": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "attack": "query.has_target && !query.facing_target_to_range_attack"
+     }
+    ]
+   },
+   "attack": {
+    "animations": [
+     "skeleton_attack"
+    ],
+    "transitions": [
+     {
+      "default": "!query.has_target || query.facing_target_to_range_attack"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.creeper.head": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     "creeper_head"
+    ]
+   }
+  }
+ },
+ "controller.animation.creeper.legs": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     "creeper_legs"
+    ]
+   }
+  }
+ },
+ "controller.animation.creeper.swelling": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     "creeper_swelling"
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_swampmonster.attack_bare_hand": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_bare_hand": "variable.is_holding_left != 1.0"
+     }
+    ]
+   },
+   "is_bare_hand": {
+    "animations": [
+     "zombie_attack_bare_hand"
+    ],
+    "transitions": [
+     {
+      "default": "variable.is_holding_left == 1.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_swampmonster.swimming": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "is_swimming": "variable.swim_amount > 0.0"
+     }
+    ]
+   },
+   "is_swimming": {
+    "animations": [
+     "swimming"
+    ],
+    "transitions": [
+     {
+      "default": "variable.swim_amount <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.nethercat.look_at_target": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     "look_at_target"
+    ]
+   }
+  }
+ },
+ "controller.animation.nethercat.move": {
+  "initial_state": "walking",
+  "states": {
+   "walking": {
+    "animations": [
+     {
+      "walk": "query.modified_move_speed"
+     }
+    ],
+    "transitions": [
+     {
+      "attacking": "query.is_delayed_attacking == 1"
+     }
+    ]
+   },
+   "attacking": {
+    "animations": [
+     "attack"
+    ],
+    "blend_transition": 0.2,
+    "blend_via_shortest_path": true,
+    "transitions": [
+     {
+      "walking": "query.is_delayed_attacking == 0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.augustolophus": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     {
+      "stand": "!query.modified_move_speed"
+     },
+     {
+      "walk": "query.modified_move_speed"
+     },
+     "look_at_target"
+    ]
+   }
+  }
+ },
+ "controller.animation.bracheo": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     {
+      "stand": "!query.modified_move_speed"
+     },
+     {
+      "walk": "query.modified_move_speed"
+     },
+     "look_at_target"
+    ],
+    "blend_transition": 0.5
+   }
+  }
+ },
+ "controller.animation.hadro": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     {
+      "stand": "!query.modified_move_speed"
+     },
+     {
+      "walk": "query.modified_move_speed"
+     },
+     "look_at_target"
+    ],
+    "transitions": [
+     {
+      "run": "query.is_moving && query.is_angry"
+     }
+    ]
+   },
+   "run": {
+    "animations": [
+     {
+      "run": "query.modified_move_speed"
+     }
+    ],
+    "transitions": [
+     {
+      "default": "!query.is_moving || query.is_playing_dead"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.lampeo": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     {
+      "stand": "!query.modified_move_speed"
+     },
+     {
+      "walk": "query.modified_move_speed"
+     },
+     "look_at_target"
+    ],
+    "transitions": [
+     {
+      "run": "query.is_moving && query.is_angry"
+     }
+    ]
+   },
+   "run": {
+    "animations": [
+     {
+      "run": "query.modified_move_speed"
+     }
+    ],
+    "transitions": [
+     {
+      "default": "!query.is_moving || query.is_playing_dead"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.ourano": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     {
+      "stand": "!query.modified_move_speed"
+     },
+     {
+      "walk": "query.modified_move_speed"
+     },
+     "look_at_target"
+    ],
+    "transitions": [
+     {
+      "run": "query.is_moving && query.is_angry"
+     }
+    ]
+   },
+   "run": {
+    "animations": [
+     {
+      "run": "query.modified_move_speed"
+     }
+    ],
+    "transitions": [
+     {
+      "default": "!query.is_moving || query.is_playing_dead"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.stegosaurus": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     {
+      "stand": "!query.modified_move_speed"
+     },
+     {
+      "walk": "query.modified_move_speed"
+     },
+     "look_at_target"
+    ],
+    "blend_transition": 0.5
+   }
+  }
+ },
+ "controller.animation.ankylo": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     {
+      "stand": "!query.modified_move_speed"
+     },
+     {
+      "walk": "query.modified_move_speed"
+     },
+     "look_at_target"
+    ],
+    "transitions": [
+     {
+      "run": "query.is_moving && query.is_angry"
+     }
+    ]
+   },
+   "run": {
+    "animations": [
+     {
+      "run": "query.modified_move_speed"
+     }
+    ],
+    "transitions": [
+     {
+      "default": "!query.is_moving || query.is_playing_dead"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.spiny": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     {
+      "stand": "!query.modified_move_speed"
+     },
+     {
+      "walk": "query.modified_move_speed"
+     },
+     "look_at_target"
+    ],
+    "transitions": [
+     {
+      "swimming": "query.is_moving"
+     }
+    ]
+   },
+   "swimming": {
+    "animations": [
+     {
+      "swim": "query.is_swimming"
+     }
+    ],
+    "transitions": [
+     {
+      "default": "!query.is_moving || query.is_playing_dead || !query.is_swimming"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.trex": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     {
+      "stand": "!query.modified_move_speed"
+     },
+     {
+      "walk": "query.modified_move_speed"
+     },
+     "look_at_target"
+    ]
+   }
+  }
+ },
+ "controller.animation.tricera": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     {
+      "stand": "!query.modified_move_speed"
+     },
+     {
+      "walk": "query.modified_move_speed"
+     },
+     "look_at_target"
+    ]
+   }
+  }
+ },
+ "controller.animation.tylosaur": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     {
+      "still": "!query.modified_move_speed"
+     },
+     {
+      "swim": "query.modified_move_speed"
+     },
+     "look_at_target"
+    ]
+   }
+  }
+ },
+ "controller.animation.rhinoceros": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     {
+      "idle": "!query.modified_move_speed"
+     },
+     {
+      "walk": "query.modified_move_speed"
+     },
+     "look_at_target"
+    ],
+    "transitions": [
+     {
+      "mad": "query.is_moving && query.is_angry"
+     }
+    ]
+   },
+   "mad": {
+    "animations": [
+     {
+      "mad": "query.modified_move_speed"
+     }
+    ],
+    "transitions": [
+     {
+      "default": "!query.is_moving || query.is_playing_dead"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskagum.shiver": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "shiver": "variable.tendril_animation > 0"
+     }
+    ]
+   },
+   "shiver": {
+    "animations": [
+     "shiver"
+    ],
+    "transitions": [
+     {
+      "default": "variable.tendril_animation <= 0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskagum.sniff": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "sniff": "query.is_sniffing"
+     }
+    ]
+   },
+   "sniff": {
+    "animations": [
+     "sniff"
+    ],
+    "transitions": [
+     {
+      "default": "!query.is_sniffing"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskagum.roar": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "roar": "query.is_roaring"
+     }
+    ]
+   },
+   "roar": {
+    "animations": [
+     "roar"
+    ],
+    "transitions": [
+     {
+      "default": "!query.is_roaring"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskagum.melee_attacking": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "attack": "variable.attack_time > 0.0"
+     }
+    ]
+   },
+   "attack": {
+    "animations": [
+     "melee_attack"
+    ],
+    "transitions": [
+     {
+      "default": "variable.attack_time <= 0.0"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.pa_bykaskagum.sonic_boom": {
+  "states": {
+   "default": {
+    "transitions": [
+     {
+      "sonic_attack": "query.is_sonic_boom"
+     }
+    ]
+   },
+   "sonic_attack": {
+    "animations": [
+     "sonic_boom"
+    ],
+    "transitions": [
+     {
+      "default": "!query.is_sonic_boom"
+     }
+    ]
+   }
+  }
+ }
+}

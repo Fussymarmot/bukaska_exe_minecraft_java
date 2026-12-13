@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "A B",
+  "CCC",
+  "CCC"
+ ],
+ "key": {
+  "A": "pa:bykaskadobri",
+  "B": "pa:breadnuggets",
+  "C": "minecraft:iron_ingot"
+ },
+ "result": {
+  "id": "pa:bykaskametal",
+  "count": 6
+ }
+}

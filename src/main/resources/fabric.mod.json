@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "bukaska_exe",
+  "version": "${version}",
+  "name": "bukaska_exe",
+  "description": "Fabric port of the Bedrock addon bykaski.exe.legacy (mobs, items, blocks, recipes, animations). All content ids keep the original pa: namespace.",
+  "authors": ["nlogi (original addon)"],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/pa/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["pa.bukaska.BukaskaExe"],
+    "client": ["pa.bukaska.client.BukaskaExeClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": ">=26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

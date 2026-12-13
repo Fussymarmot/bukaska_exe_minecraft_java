@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "A",
+  "B"
+ ],
+ "key": {
+  "A": "minecraft:wheat_seeds",
+  "B": "minecraft:string"
+ },
+ "result": {
+  "id": "pa:bykaskabogach_spawn_egg",
+  "count": 1
+ }
+}

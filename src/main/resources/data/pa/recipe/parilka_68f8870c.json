@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "ABA",
+  " C "
+ ],
+ "key": {
+  "A": "pa:bykaskadobri",
+  "B": "pa:levitation_bykaska",
+  "C": "pa:nullparilka"
+ },
+ "result": {
+  "id": "pa:parilka",
+  "count": 1
+ }
+}

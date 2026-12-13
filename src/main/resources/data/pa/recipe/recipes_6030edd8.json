@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BC"
+ ],
+ "key": {
+  "B": "minecraft:slime_ball",
+  "C": "minecraft:rotten_flesh"
+ },
+ "result": {
+  "id": "pa:kirieski_spawn_egg",
+  "count": 1
+ }
+}

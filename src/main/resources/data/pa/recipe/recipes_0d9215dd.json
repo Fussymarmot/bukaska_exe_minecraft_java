@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "A",
+  "B"
+ ],
+ "key": {
+  "A": "minecraft:stick",
+  "B": "minecraft:dirt"
+ },
+ "result": {
+  "id": "pa:infectdjdj_spawn_egg",
+  "count": 1
+ }
+}

@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "pa:item/pa_bykaskaalkaeh_spawn_egg"
+ }
+}

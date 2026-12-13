@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "AB"
+ ],
+ "key": {
+  "A": "minecraft:wooden_hoe",
+  "B": "minecraft:dirt"
+ },
+ "result": {
+  "id": "pa:slepper_spawn_egg",
+  "count": 1
+ }
+}

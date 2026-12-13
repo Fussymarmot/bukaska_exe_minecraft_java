@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "A",
+  "B"
+ ],
+ "key": {
+  "A": "minecraft:clay_ball",
+  "B": "minecraft:dirt"
+ },
+ "result": {
+  "id": "pa:mutantbeee_spawn_egg",
+  "count": 1
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "ABA",
+  "ACA",
+  "ADA"
+ ],
+ "key": {
+  "A": "pa:bykaskametal",
+  "B": "minecraft:fire_charge",
+  "C": "pa:levitation_bykaska",
+  "D": "minecraft:blaze_powder"
+ },
+ "result": {
+  "id": "pa:parilkagranata2",
+  "count": 6
+ }
+}

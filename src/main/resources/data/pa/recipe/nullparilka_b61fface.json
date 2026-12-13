@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "A A",
+  "ABA",
+  "ACA"
+ ],
+ "key": {
+  "A": "pa:bykaskametal",
+  "B": "pa:broken_vape",
+  "C": "pa:gearmodel"
+ },
+ "result": {
+  "id": "pa:nullparilka",
+  "count": 1
+ }
+}

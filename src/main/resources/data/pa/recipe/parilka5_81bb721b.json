@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "ABC",
+  "DEF",
+  "GHI"
+ ],
+ "key": {
+  "A": "pa:bykaskadoevil",
+  "B": "pa:levitation_bykaska",
+  "C": "pa:otrava",
+  "D": "pa:bykaskgats6",
+  "E": "pa:parilka4",
+  "F": "pa:bykaskameet",
+  "G": "pa:bykaskgats5",
+  "H": "pa:bykaskgats3",
+  "I": "pa:bykaskgats1"
+ },
+ "result": {
+  "id": "pa:parilka5",
+  "count": 1
+ }
+}

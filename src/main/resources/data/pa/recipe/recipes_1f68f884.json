@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " A ",
+  "BB ",
+  " A "
+ ],
+ "key": {
+  "A": "minecraft:coal",
+  "B": "minecraft:dirt"
+ },
+ "result": {
+  "id": "pa:chihanmetatel_spawn_egg",
+  "count": 1
+ }
+}

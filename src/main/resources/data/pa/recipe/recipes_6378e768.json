@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "B",
+  "C"
+ ],
+ "key": {
+  "B": "minecraft:slime_ball",
+  "C": "minecraft:dirt"
+ },
+ "result": {
+  "id": "pa:mutantexe_spawn_egg",
+  "count": 1
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "A",
+  "B"
+ ],
+ "key": {
+  "A": "minecraft:oak_log",
+  "B": "minecraft:dirt"
+ },
+ "result": {
+  "id": "pa:pherustorik_spawn_egg",
+  "count": 1
+ }
+}

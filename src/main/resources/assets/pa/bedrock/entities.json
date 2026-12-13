@@ -1,0 +1,3374 @@
+{
+ "silverfish": {
+  "geometry": {
+   "default": "geometry.pa_silverfish_default"
+  },
+  "textures": {
+   "default": "pa_silverfish"
+  },
+  "animations": {
+   "move": "animation.silverfish.move"
+  },
+  "controllers": {
+   "move": "controller.animation.pa_silverfish.move"
+  },
+  "animate": [],
+  "pre_animation": [],
+  "initialize": [],
+  "scale": null
+ },
+ "torfytopets": {
+  "geometry": {
+   "default": "geometry.pa_torfytopets_default"
+  },
+  "textures": {
+   "default": "pa_torfytopets"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.body": "animation.humanoid.riding.body",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "attack_controller": "controller.animation.drowned.attack.rotations",
+   "zombie_attack_bare_hand": "animation.zombie.attack_bare_hand",
+   "attack_rotations": "animation.drowned.attack.rotations",
+   "swimming": "animation.zombie.swimming"
+  },
+  "controllers": {},
+  "animate": [
+   {
+    "humanoid_big_head": "query.is_baby"
+   },
+   "look_at_target",
+   "move",
+   {
+    "riding.body": "query.is_riding"
+   },
+   {
+    "riding.arms": "query.is_riding"
+   },
+   {
+    "riding.legs": "query.is_riding"
+   },
+   "holding",
+   {
+    "charging": "query.is_charging"
+   },
+   "attack_controller",
+   {
+    "brandish_spear": "variable.is_brandishing_spear"
+   },
+   "bob",
+   {
+    "damage_nearby_mobs": "variable.damage_nearby_mobs"
+   },
+   {
+    "use_item_progress": "( variable.use_item_interval_progress > 0.0 ) || ( variable.use_item_startup_progress > 0.0 )"
+   },
+   {
+    "swimming": "variable.swim_amount > 0.0"
+   }
+  ],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "bukaskagastrobiter": {
+  "geometry": {
+   "default": "geometry.pa_bukaskagastrobiter_default"
+  },
+  "textures": {
+   "default": "pa_bukaskagastrobiter"
+  },
+  "animations": {
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "swimming": "animation.humanoid.swimming",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "skeleton_attack": "animation.skeleton.attack"
+  },
+  "controllers": {
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "swimming": "controller.animation.humanoid.swimming",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "skeleton_attack": "controller.animation.skeleton.attack"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "kirieski": {
+  "geometry": {
+   "default": "geometry.pa_kirieski_default"
+  },
+  "textures": {
+   "default": "pa_kirieski"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_kirieski.attack_bare_hand",
+   "swimming": "animation.pa_kirieski.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_kirieski.attack_bare_hand",
+   "swimming": "controller.animation.pa_kirieski.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "simple_carbykaska": {
+  "geometry": {
+   "default": "geometry.pa_simple_carbykaska_default"
+  },
+  "textures": {
+   "default": "pa_simple_carbykaska"
+  },
+  "animations": {
+   "walk": "animation.pa_simple_carbykaska.walk",
+   "idle": "animation.pa_simple_carbykaska.idle"
+  },
+  "controllers": {},
+  "animate": [
+   "root",
+   {
+    "walk": "query.is_moving"
+   },
+   {
+    "idle": "!query.is_moving"
+   }
+  ],
+  "pre_animation": [],
+  "initialize": [],
+  "scale": null
+ },
+ "bykaskaraper": {
+  "geometry": {
+   "default": "geometry.pa_bykaskaraper_default"
+  },
+  "textures": {
+   "default": "pa_bykaskaraper"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.pa_bykaskaraper.big_head",
+   "look_at_target_default": "animation.pa_bykaskaraper.look_at_target.default",
+   "look_at_target_gliding": "animation.pa_bykaskaraper.look_at_target.gliding",
+   "look_at_target_swimming": "animation.pa_bykaskaraper.look_at_target.swimming",
+   "move": "animation.pa_bykaskaraper.move",
+   "riding.arms": "animation.pa_bykaskaraper.riding.arms",
+   "riding.legs": "animation.pa_bykaskaraper.riding.legs",
+   "holding": "animation.pa_bykaskaraper.holding",
+   "brandish_spear": "animation.pa_bykaskaraper.brandish_spear",
+   "charging": "animation.pa_bykaskaraper.charging",
+   "attack.rotations": "animation.pa_bykaskaraper.attack.rotations",
+   "sneaking": "animation.pa_bykaskaraper.sneaking",
+   "bob": "animation.pa_bykaskaraper.bob",
+   "damage_nearby_mobs": "animation.pa_bykaskaraper.damage_nearby_mobs",
+   "bow_and_arrow": "animation.pa_bykaskaraper.bow_and_arrow",
+   "use_item_progress": "animation.pa_bykaskaraper.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_bykaskaraper.attack_bare_hand",
+   "swimming": "animation.pa_bykaskaraper.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.pa_bykaskaraper.look_at_target",
+   "move": "controller.animation.pa_bykaskaraper.move",
+   "riding": "controller.animation.pa_bykaskaraper.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.pa_bykaskaraper.brandish_spear",
+   "charging": "controller.animation.pa_bykaskaraper.charging",
+   "attack": "controller.animation.pa_bykaskaraper.attack",
+   "sneaking": "controller.animation.pa_bykaskaraper.sneaking",
+   "bob": "controller.animation.pa_bykaskaraper.bob",
+   "damage_nearby_mobs": "controller.animation.pa_bykaskaraper.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.pa_bykaskaraper.bow_and_arrow",
+   "use_item_progress": "controller.animation.pa_bykaskaraper.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_bykaskaraper.attack_bare_hand",
+   "swimming": "controller.animation.pa_bykaskaraper.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "slepper": {
+  "geometry": {
+   "default": "geometry.pa_slepper_default"
+  },
+  "textures": {
+   "default": "pa_slepper"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_slepper.attack_bare_hand",
+   "swimming": "animation.pa_slepper.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_slepper.attack_bare_hand",
+   "swimming": "controller.animation.pa_slepper.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "chihanmetatel": {
+  "geometry": {
+   "default": "geometry.pa_chihanmetatel_default"
+  },
+  "textures": {
+   "default": "pa_chihanmetatel"
+  },
+  "animations": {
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "swimming": "animation.zombie.swimming",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "skeleton_attack": "animation.pa_chihanmetatel.attack"
+  },
+  "controllers": {
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "swimming": "controller.animation.zombie.swimming",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "skeleton_attack": "controller.animation.pa_chihanmetatel.attack"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_with_respect_to_player = 0.5;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "swampmonster": {
+  "geometry": {
+   "default": "geometry.pa_swampmonster_default"
+  },
+  "textures": {
+   "default": "pa_swampmonster"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_swampmonster.attack_bare_hand",
+   "swimming": "animation.pa_swampmonster.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_swampmonster.attack_bare_hand",
+   "swimming": "controller.animation.pa_swampmonster.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "bykaskabomj": {
+  "geometry": {
+   "default": "geometry.pa_bykaskabomj_default"
+  },
+  "textures": {
+   "default": "pa_bykaskabomj"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_bykaskabomj.attack_bare_hand",
+   "swimming": "animation.pa_bykaskabomj.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_bykaskabomj.attack_bare_hand",
+   "swimming": "controller.animation.pa_bykaskabomj.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "chigan1": {
+  "geometry": {
+   "default": "geometry.pa_chigan1_default"
+  },
+  "textures": {
+   "default": "pa_chigan1"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.body": "animation.humanoid.riding.body",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.zombie.attack_bare_hand",
+   "swimming": "animation.zombie.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.zombie.attack_bare_hand",
+   "swimming": "controller.animation.zombie.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "bykaskaturel": {
+  "geometry": {
+   "default": "geometry.pa_bykaskaturel_default"
+  },
+  "textures": {
+   "default": "pa_bykaskaturel"
+  },
+  "animations": {
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "swimming": "animation.zombie.swimming",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "skeleton_attack": "animation.pa_bykaskaturel.attack"
+  },
+  "controllers": {
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "swimming": "controller.animation.zombie.swimming",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "skeleton_attack": "controller.animation.pa_bykaskaturel.attack"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_with_respect_to_player = 0.5;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "bykaskaexe": {
+  "geometry": {
+   "default": "geometry.pa_bykaskaexe_default"
+  },
+  "textures": {
+   "default": "pa_bykaskaexe"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_bykaskaexe.attack_bare_hand",
+   "swimming": "animation.pa_bykaskaexe.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_bykaskaexe.attack_bare_hand",
+   "swimming": "controller.animation.pa_bykaskaexe.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "strikeparilka_bullet": {
+  "geometry": {
+   "default": "geometry.pa_strikeparilka_bullet"
+  },
+  "textures": {
+   "default": "pa_strikeparilka_bullet"
+  },
+  "animations": {
+   "move": "animation.pabullet.move"
+  },
+  "controllers": {},
+  "animate": [
+   "move"
+  ],
+  "pre_animation": [],
+  "initialize": [],
+  "scale": null
+ },
+ "bykaskadoctor": {
+  "geometry": {
+   "default": "geometry.pa_bykaskadoctor_default"
+  },
+  "textures": {
+   "default": "pa_bykaskadoctor"
+  },
+  "animations": {
+   "look_at_target_default": "animation.pa_bykaskadoctor.look_at_target.default",
+   "look_at_target_gliding": "animation.pa_bykaskadoctor.look_at_target.gliding",
+   "look_at_target_swimming": "animation.pa_bykaskadoctor.look_at_target.swimming",
+   "move": "animation.pa_bykaskadoctor.move",
+   "riding.arms": "animation.pa_bykaskadoctor.riding.arms",
+   "riding.legs": "animation.pa_bykaskadoctor.riding.legs",
+   "holding": "animation.pa_bykaskadoctor.holding",
+   "brandish_spear": "animation.pa_bykaskadoctor.brandish_spear",
+   "charging": "animation.pa_bykaskadoctor.charging",
+   "attack.rotations": "animation.pa_bykaskadoctor.attack.rotations",
+   "sneaking": "animation.pa_bykaskadoctor.sneaking",
+   "bob": "animation.pa_bykaskadoctor.bob",
+   "damage_nearby_mobs": "animation.pa_bykaskadoctor.damage_nearby_mobs",
+   "bow_and_arrow": "animation.pa_bykaskadoctor.bow_and_arrow",
+   "swimming": "animation.pa_bykaskadoctor.swimming",
+   "use_item_progress": "animation.pa_bykaskadoctor.use_item_progress",
+   "skeleton_attack": "animation.pa_bykaskadoctor.attack"
+  },
+  "controllers": {
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "swimming": "controller.animation.humanoid.swimming",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "skeleton_attack": "controller.animation.skeleton.attack"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "simple_carbykaskabantit": {
+  "geometry": {
+   "default": "geometry.pa_simple_carbykaskabantit_default"
+  },
+  "textures": {
+   "default": "pa_simple_carbykaskabantit"
+  },
+  "animations": {
+   "walk": "animation.pa_simple_carbykaskabantit.walk",
+   "idle": "animation.pa_simple_carbykaskabantit.idle"
+  },
+  "controllers": {},
+  "animate": [
+   "root",
+   {
+    "walk": "query.is_moving"
+   },
+   {
+    "idle": "!query.is_moving"
+   }
+  ],
+  "pre_animation": [],
+  "initialize": [],
+  "scale": null
+ },
+ "bykaskafly": {
+  "geometry": {
+   "default": "geometry.pa_bykaskafly_default"
+  },
+  "textures": {
+   "default": "pa_bykaskafly",
+   "shooting": "pa_bykaskafly"
+  },
+  "animations": {
+   "move": "animation.pa_bykaskafly.move",
+   "scale": "animation.pa_bykaskafly.scale"
+  },
+  "controllers": {
+   "move": "controller.animation.pa_bykaskafly.move",
+   "scale": "controller.animation.pa_bykaskafly.scale"
+  },
+  "animate": [],
+  "pre_animation": [],
+  "initialize": [],
+  "scale": null
+ },
+ "dingle": {
+  "geometry": {
+   "default": "geometry.pa_dingle_default"
+  },
+  "textures": {
+   "default": "pa_dingle"
+  },
+  "animations": {
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "swimming": "animation.humanoid.swimming",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "skeleton_attack": "animation.skeleton.attack"
+  },
+  "controllers": {
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "swimming": "controller.animation.humanoid.swimming",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "skeleton_attack": "controller.animation.skeleton.attack"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "bykaskaalkaeh": {
+  "geometry": {
+   "default": "geometry.pa_bykaskaalkaeh_default"
+  },
+  "textures": {
+   "default": "pa_bykaskaalkaeh"
+  },
+  "animations": {
+   "look_at_target_default": "animation.pa_bykaskaalkaeh.look_at_target.default",
+   "look_at_target_gliding": "animation.pa_bykaskaalkaeh.look_at_target.gliding",
+   "look_at_target_swimming": "animation.pa_bykaskaalkaeh.look_at_target.swimming",
+   "move": "animation.pa_bykaskaalkaeh.move",
+   "riding.arms": "animation.pa_bykaskaalkaeh.riding.arms",
+   "riding.legs": "animation.pa_bykaskaalkaeh.riding.legs",
+   "holding": "animation.pa_bykaskaalkaeh.holding",
+   "brandish_spear": "animation.pa_bykaskaalkaeh.brandish_spear",
+   "charging": "animation.pa_bykaskaalkaeh.charging",
+   "attack.rotations": "animation.pa_bykaskaalkaeh.attack.rotations",
+   "sneaking": "animation.pa_bykaskaalkaeh.sneaking",
+   "bob": "animation.pa_bykaskaalkaeh.bob",
+   "damage_nearby_mobs": "animation.pa_bykaskaalkaeh.damage_nearby_mobs",
+   "bow_and_arrow": "animation.pa_bykaskaalkaeh.bow_and_arrow",
+   "swimming": "animation.pa_bykaskaalkaeh.swimming",
+   "use_item_progress": "animation.pa_bykaskaalkaeh.use_item_progress",
+   "skeleton_attack": "animation.pa_bykaskaalkaeh.attack"
+  },
+  "controllers": {
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "swimming": "controller.animation.humanoid.swimming",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "skeleton_attack": "controller.animation.skeleton.attack"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "byksskaeater": {
+  "geometry": {
+   "default": "geometry.pa_byksskaeater_default"
+  },
+  "textures": {
+   "default": "pa_byksskaeater"
+  },
+  "animations": {
+   "walk": "animation.pa_byksskaeater.walk",
+   "look_at_target": "animation.pa_byksskaeater.look_at_target",
+   "idle_mouth": "animation.pa_byksskaeater.idle_mouth",
+   "stunned": "animation.pa_byksskaeater.stunned",
+   "roaring": "animation.pa_byksskaeater.roaring",
+   "move": "controller.animation.pa_byksskaeater.move",
+   "head": "controller.animation.pa_byksskaeater.head_movement",
+   "biting": "animation.pa_byksskaeater.biting"
+  },
+  "controllers": {},
+  "animate": [
+   "move",
+   "head"
+  ],
+  "pre_animation": [
+   "variable.roar_length = 1.0;",
+   "variable.bite_anim_duration = 0.75f;",
+   "variable.bite_neck_length = 10;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "bykaskagum": {
+  "geometry": {
+   "default": "geometry.pa_bykaskagum_default"
+  },
+  "textures": {
+   "default": "pa_bykaskagum",
+   "bioluminescent_layer": "pa_bykaskagum",
+   "spots_1": "pa_bykaskagum",
+   "spots_2": "pa_bykaskagum",
+   "tendrils": "pa_bykaskagum",
+   "heart": "pa_bykaskagum"
+  },
+  "animations": {
+   "emerge": "animation.pa_bykaskagum.emerge",
+   "sniff": "animation.pa_bykaskagum.sniff",
+   "sniff_controller": "controller.animation.pa_bykaskagum.sniff",
+   "dig": "animation.pa_bykaskagum.dig",
+   "roar": "animation.pa_bykaskagum.roar",
+   "roar_controller": "controller.animation.pa_bykaskagum.roar",
+   "shiver": "animation.pa_bykaskagum.shiver",
+   "shiver_controller": "controller.animation.pa_bykaskagum.shiver",
+   "base_pose": "animation.pa_bykaskagum.base_pose.v1.0",
+   "look_at_target": "animation.pa_bykaskagum.look_at_target.default",
+   "move": "animation.pa_bykaskagum.move",
+   "melee_attack": "animation.pa_bykaskagum.attack",
+   "melee_attack_controller": "controller.animation.pa_bykaskagum.melee_attacking",
+   "bob": "animation.pa_bykaskagum.bob",
+   "swimming": "animation.pa_bykaskagum.swimming.v1.0",
+   "hurt": "animation.warden.hurt",
+   "hurt_controller": "controller.animation.warden.hurt",
+   "sonic_boom": "animation.pa_bykaskagum.sonic_boom",
+   "sonic_boom_controller": "controller.animation.pa_bykaskagum.sonic_boom"
+  },
+  "controllers": {},
+  "animate": [
+   "base_pose",
+   {
+    "move": "!(query.is_emerging || query.is_digging)"
+   },
+   "shiver_controller",
+   "bob",
+   {
+    "emerge": "query.is_emerging"
+   },
+   "sniff_controller",
+   {
+    "dig": "query.is_digging"
+   },
+   "roar_controller",
+   {
+    "look_at_target": "!(query.is_emerging || query.is_digging)"
+   },
+   "melee_attack_controller",
+   {
+    "swimming": "query.swim_amount > 0.0"
+   },
+   "sonic_boom_controller"
+  ],
+  "pre_animation": [
+   "variable.animation_speed = Math.min(0.5, 3.0 * query.modified_move_speed);",
+   "variable.anim_pos_mod = 49.388962;",
+   "variable.bob = query.life_time * 20;",
+   "variable.modified_bob = variable.bob * 0.1 * 57.2958;",
+   "variable.modified_bob_sin = math.sin(variable.modified_bob);",
+   "variable.modified_bob_cos = math.cos(variable.modified_bob);",
+   "variable.pi = 180;",
+   "variable.halfpi = variable.pi / 2.0;",
+   "variable.tendril_animation_length = 0.5;",
+   "variable.head_x_rot = (68.7549 * math.cos(query.modified_distance_moved * variable.anim_pos_mod + variable.halfpi) * math.min(0.35, variable.animation_speed)) + (math.sin(variable.bob * 5.72958) * 0.06);",
+   "variable.head_z_rot = (17.1887 * math.sin(query.modified_distance_moved * variable.anim_pos_mod) * variable.animation_speed) + (Math.cos(variable.bob * 5.72958) * 0.06);",
+   "variable.body_x_rot = (57.2958 * math.cos(query.modified_distance_moved * variable.anim_pos_mod) * math.min(0.35, variable.animation_speed)) + (math.cos(variable.bob * 5.72958) * 0.025);",
+   "variable.body_z_rot = (5.72958 * math.sin(query.modified_distance_moved * variable.anim_pos_mod) * variable.animation_speed) + (math.sin(variable.bob * 5.72958) * 0.025);",
+   "variable.left_leg_x_rot = 57.2958 * math.cos(query.modified_distance_moved * variable.anim_pos_mod) * variable.animation_speed;",
+   "variable.right_leg_x_rot = 57.2958 * math.cos(query.modified_distance_moved * variable.anim_pos_mod + variable.pi) * variable.animation_speed;",
+   "variable.left_arm_x_rot = -(45.8366 * math.cos(query.modified_distance_moved * variable.anim_pos_mod) * variable.animation_speed);",
+   "variable.right_arm_x_rot = -(45.8366 * math.sin(query.modified_distance_moved * variable.anim_pos_mod) * variable.animation_speed);",
+   "variable.vibration_phase = query.time_since_last_vibration_detection;",
+   "variable.tendril_animation = variable.vibration_phase < 0.0 ? 0.0 : 1.0 - (math.min(query.time_since_last_vibration_detection, variable.tendril_animation_length) / variable.tendril_animation_length);",
+   "variable.left_tendril_x_rot = variable.tendril_animation * (math.cos(variable.bob * 128.9155) * variable.pi * 0.1);",
+   "variable.right_tendril_x_rot = variable.left_tendril_x_rot * -1;",
+   "variable.spots_1_alpha = 0.25 * math.cos(variable.bob * 2.578);",
+   "variable.spots_2_alpha = 0.25 * math.cos(variable.bob * 2.578 + 180.0);",
+   "variable.tendrils_alpha = variable.tendril_animation;",
+   "variable.heart_alpha = 0.8 * (1.0 - query.heartbeat_phase);"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "bykaskaprorab": {
+  "geometry": {
+   "default": "geometry.pa_bykaskaprorab_default"
+  },
+  "textures": {
+   "default": "pa_bykaskaprorab"
+  },
+  "animations": {
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "swimming": "animation.humanoid.swimming",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "skeleton_attack": "animation.skeleton.attack"
+  },
+  "controllers": {
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "swimming": "controller.animation.humanoid.swimming",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "skeleton_attack": "controller.animation.skeleton.attack"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "parilkakill_bullet": {
+  "geometry": {
+   "default": "geometry.pa_parilkakill_bullet"
+  },
+  "textures": {
+   "default": "pa_parilkakill_bullet"
+  },
+  "animations": {
+   "move": "animation.pabullet.move"
+  },
+  "controllers": {},
+  "animate": [
+   "move"
+  ],
+  "pre_animation": [],
+  "initialize": [],
+  "scale": null
+ },
+ "lord": {
+  "geometry": {
+   "default": "geometry.pa_lord_default"
+  },
+  "textures": {
+   "default": "pa_lord"
+  },
+  "animations": {
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "swimming": "animation.humanoid.swimming",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "skeleton_attack": "animation.skeleton.attack"
+  },
+  "controllers": {
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "swimming": "controller.animation.humanoid.swimming",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "skeleton_attack": "controller.animation.skeleton.attack"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "ktoto": {
+  "geometry": {
+   "default": "geometry.pa_ktoto_default"
+  },
+  "textures": {
+   "default": "pa_ktoto"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_ktoto.attack_bare_hand",
+   "swimming": "animation.pa_ktoto.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_ktoto.attack_bare_hand",
+   "swimming": "controller.animation.pa_ktoto.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "mutantbeee": {
+  "geometry": {
+   "default": "geometry.pa_mutantbeee_default"
+  },
+  "textures": {
+   "default": "pa_mutantbeee"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_mutantbeee.attack_bare_hand",
+   "swimming": "animation.pa_mutantbeee.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_mutantbeee.attack_bare_hand",
+   "swimming": "controller.animation.pa_mutantbeee.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "glist": {
+  "geometry": {
+   "default": "geometry.pa_glist_default"
+  },
+  "textures": {
+   "default": "pa_glist"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_glist.attack_bare_hand",
+   "swimming": "animation.pa_glist.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_glist.attack_bare_hand",
+   "swimming": "controller.animation.pa_glist.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "bykaskafly3": {
+  "geometry": {
+   "default": "geometry.pa_bykaskafly3_default"
+  },
+  "textures": {
+   "default": "pa_bykaskafly3",
+   "shooting": "pa_bykaskafly3"
+  },
+  "animations": {
+   "move": "animation.pa_bykaskafly3.move",
+   "scale": "animation.pa_bykaskafly3.scale"
+  },
+  "controllers": {
+   "move": "controller.animation.pa_bykaskafly3.move",
+   "scale": "controller.animation.pa_bykaskafly3.scale"
+  },
+  "animate": [],
+  "pre_animation": [],
+  "initialize": [],
+  "scale": null
+ },
+ "bykaskabariga": {
+  "geometry": {
+   "default": "geometry.pa_bykaskabariga_default"
+  },
+  "textures": {
+   "default": "pa_bykaskabariga"
+  },
+  "animations": {
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "swimming": "animation.humanoid.swimming",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "skeleton_attack": "animation.skeleton.attack"
+  },
+  "controllers": {
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "swimming": "controller.animation.humanoid.swimming",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "skeleton_attack": "controller.animation.skeleton.attack"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "voin": {
+  "geometry": {
+   "default": "geometry.pa_voin_default"
+  },
+  "textures": {
+   "default": "pa_voin"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_voin.attack_bare_hand",
+   "swimming": "animation.pa_voin.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_voin.attack_bare_hand",
+   "swimming": "controller.animation.pa_voin.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "bykaskamet_bullet": {
+  "geometry": {
+   "default": "geometry.pa_bykaskamet_bullet"
+  },
+  "textures": {
+   "default": "pa_bykaskamet_bullet"
+  },
+  "animations": {
+   "move": "animation.pabullet.move"
+  },
+  "controllers": {},
+  "animate": [
+   "move"
+  ],
+  "pre_animation": [],
+  "initialize": [],
+  "scale": null
+ },
+ "hhhjjiiijkkkjvfs": {
+  "geometry": {
+   "default": "geometry.pa_hhhjjiiijkkkjvfs_default"
+  },
+  "textures": {
+   "default": "pa_hhhjjiiijkkkjvfs"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.body": "animation.humanoid.riding.body",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.zombie.attack_bare_hand",
+   "swimming": "animation.zombie.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.zombie.attack_bare_hand",
+   "swimming": "controller.animation.zombie.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "yrodishe": {
+  "geometry": {
+   "default": "geometry.pa_yrodishe_default"
+  },
+  "textures": {
+   "default": "pa_yrodishe"
+  },
+  "animations": {
+   "look_at_target": "animation.common.look_at_target",
+   "move": "animation.blaze.move"
+  },
+  "controllers": {
+   "move": "controller.animation.blaze.move",
+   "flame": "controller.animation.blaze.flame"
+  },
+  "animate": [],
+  "pre_animation": [],
+  "initialize": [],
+  "scale": null
+ },
+ "kingbykashek": {
+  "geometry": {
+   "default": "geometry.pa_kingbykashek_default"
+  },
+  "textures": {
+   "default": "pa_kingbykashek"
+  },
+  "animations": {
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "swimming": "animation.humanoid.swimming",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "skeleton_attack": "animation.skeleton.attack"
+  },
+  "controllers": {
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "swimming": "controller.animation.humanoid.swimming",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "skeleton_attack": "controller.animation.skeleton.attack"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "rodger": {
+  "geometry": {
+   "default": "geometry.pa_rodger_default"
+  },
+  "textures": {
+   "default": "pa_rodger"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_rodger.attack_bare_hand",
+   "swimming": "animation.pa_rodger.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_rodger.attack_bare_hand",
+   "swimming": "controller.animation.pa_rodger.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "limonad": {
+  "geometry": {
+   "default": "geometry.pa_limonad_default"
+  },
+  "textures": {
+   "default": "pa_limonad"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_limonad.attack_bare_hand",
+   "swimming": "animation.pa_limonad.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_limonad.attack_bare_hand",
+   "swimming": "controller.animation.pa_limonad.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "bomber": {
+  "geometry": {
+   "default": "geometry.pa_bomber_default",
+   "charged": "geometry.pa_bomber_charged"
+  },
+  "textures": {
+   "default": "pa_bomber",
+   "charged": "pa_bomber_charged"
+  },
+  "animations": {
+   "creeper_head": "animation.common.look_at_target",
+   "creeper_legs": "animation.creeper.legs",
+   "creeper_swelling": "animation.creeper.swelling",
+   "creeper_head_controller": "controller.animation.creeper.head",
+   "creeper_legs_controller": "controller.animation.creeper.legs",
+   "creeper_swelling_controller": "controller.animation.creeper.swelling"
+  },
+  "controllers": {},
+  "animate": [
+   "creeper_head_controller",
+   "creeper_legs_controller",
+   "creeper_swelling_controller"
+  ],
+  "pre_animation": [
+   "variable.wobble = Math.sin(query.swell_amount * 5730) * query.swell_amount * 0.01 + 1.0;",
+   "variable.swelling_scale1 = (Math.pow(Math.clamp(query.swell_amount, 0.0, 1.0), 4.0) * 0.4 + 1.0) * variable.wobble;",
+   "variable.swelling_scale2 = (Math.pow(Math.clamp(query.swell_amount, 0.0, 1.0), 4.0) * 0.1 + 1.0) / variable.wobble;",
+   "variable.leg_rot = Math.cos(query.modified_distance_moved * 38.17326) * 80.22 * query.modified_move_speed;",
+   "variable.flash = Math.mod(Math.Round(query.swell_amount * 10.0), 2.0);"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "bigfatnigga": {
+  "geometry": {
+   "default": "geometry.pa_bigfatnigga_default"
+  },
+  "textures": {
+   "default": "pa_bigfatnigga"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_bigfatnigga.attack_bare_hand",
+   "swimming": "animation.pa_bigfatnigga.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_bigfatnigga.attack_bare_hand",
+   "swimming": "controller.animation.pa_bigfatnigga.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "parilkagranata2_bullet": {
+  "geometry": {
+   "default": "geometry.pa_parilkagranata2_bullet"
+  },
+  "textures": {
+   "default": "pa_parilkagranata2_bullet"
+  },
+  "animations": {
+   "move": "animation.pabullet.move"
+  },
+  "controllers": {},
+  "animate": [
+   "move"
+  ],
+  "pre_animation": [],
+  "initialize": [],
+  "scale": null
+ },
+ "makdo": {
+  "geometry": {
+   "default": "geometry.pa_makdo_default"
+  },
+  "textures": {
+   "default": "pa_makdo"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_makdo.attack_bare_hand",
+   "swimming": "animation.pa_makdo.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_makdo.attack_bare_hand",
+   "swimming": "controller.animation.pa_makdo.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "lrishisnsmsk": {
+  "geometry": {
+   "default": "geometry.pa_lrishisnsmsk_default"
+  },
+  "textures": {
+   "default": "pa_lrishisnsmsk"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_lrishisnsmsk.attack_bare_hand",
+   "swimming": "animation.pa_lrishisnsmsk.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_lrishisnsmsk.attack_bare_hand",
+   "swimming": "controller.animation.pa_lrishisnsmsk.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "zagotovka": {
+  "geometry": {
+   "default": "geometry.pa_zagotovka_default"
+  },
+  "textures": {
+   "default": "pa_zagotovka"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_zagotovka.attack_bare_hand",
+   "swimming": "animation.pa_zagotovka.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_zagotovka.attack_bare_hand",
+   "swimming": "controller.animation.pa_zagotovka.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "batman": {
+  "geometry": {
+   "default": "geometry.pa_batman_default"
+  },
+  "textures": {
+   "default": "pa_batman"
+  },
+  "animations": {
+   "resting": "animation.bat.resting",
+   "flying": "animation.bat.flying"
+  },
+  "controllers": {
+   "move": "controller.animation.bat.move"
+  },
+  "animate": [],
+  "pre_animation": [],
+  "initialize": [],
+  "scale": "1.0"
+ },
+ "bykaska": {
+  "geometry": {
+   "default": "geometry.pa_bykaska_default"
+  },
+  "textures": {
+   "default": "pa_bykaska"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_bykaska.attack_bare_hand",
+   "swimming": "animation.pa_bykaska.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_bykaska.attack_bare_hand",
+   "swimming": "controller.animation.pa_bykaska.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "bykaskacorpse": {
+  "geometry": {
+   "default": "geometry.pa_bykaskacorpse_default"
+  },
+  "textures": {
+   "default": "pa_bykaskacorpse"
+  },
+  "animations": {
+   "look_at_target_default": "animation.pa_bykaskacorpse.look_at_target.default",
+   "look_at_target_gliding": "animation.pa_bykaskacorpse.look_at_target.gliding",
+   "look_at_target_swimming": "animation.pa_bykaskacorpse.look_at_target.swimming",
+   "move": "animation.pa_bykaskacorpse.move",
+   "riding.arms": "animation.pa_bykaskacorpse.riding.arms",
+   "riding.legs": "animation.pa_bykaskacorpse.riding.legs",
+   "holding": "animation.pa_bykaskacorpse.holding",
+   "brandish_spear": "animation.pa_bykaskacorpse.brandish_spear",
+   "charging": "animation.pa_bykaskacorpse.charging",
+   "attack.rotations": "animation.pa_bykaskacorpse.attack.rotations",
+   "sneaking": "animation.pa_bykaskacorpse.sneaking",
+   "bob": "animation.pa_bykaskacorpse.bob",
+   "damage_nearby_mobs": "animation.pa_bykaskacorpse.damage_nearby_mobs",
+   "bow_and_arrow": "animation.pa_bykaskacorpse.bow_and_arrow",
+   "swimming": "animation.pa_bykaskacorpse.swimming",
+   "use_item_progress": "animation.pa_bykaskacorpse.use_item_progress",
+   "skeleton_attack": "animation.pa_bykaskacorpse.attack"
+  },
+  "controllers": {
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "swimming": "controller.animation.humanoid.swimming",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "skeleton_attack": "controller.animation.skeleton.attack"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "syhary": {
+  "geometry": {
+   "default": "geometry.pa_syhary_default"
+  },
+  "textures": {
+   "default": "pa_syhary"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_syhary.attack_bare_hand",
+   "swimming": "animation.pa_syhary.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_syhary.attack_bare_hand",
+   "swimming": "controller.animation.pa_syhary.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "niggrrertrerrr": {
+  "geometry": {
+   "default": "geometry.pa_niggrrertrerrr_default"
+  },
+  "textures": {
+   "default": "pa_niggrrertrerrr"
+  },
+  "animations": {
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "swimming": "animation.humanoid.swimming",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "skeleton_attack": "animation.skeleton.attack"
+  },
+  "controllers": {
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "swimming": "controller.animation.humanoid.swimming",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "skeleton_attack": "controller.animation.skeleton.attack"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "skienxe": {
+  "geometry": {
+   "default": "geometry.pa_skienxe_default"
+  },
+  "textures": {
+   "farmer": "pa_skienxe",
+   "librarian": "pa_skienxe",
+   "priest": "pa_skienxe",
+   "smith": "pa_skienxe",
+   "butcher": "pa_skienxe"
+  },
+  "animations": {
+   "general": "animation.villager.general",
+   "look_at_target": "animation.common.look_at_target",
+   "move": "animation.villager.move",
+   "baby_transform": "animation.villager.baby_transform"
+  },
+  "controllers": {
+   "general": "controller.animation.villager.general",
+   "move": "controller.animation.villager.move",
+   "baby": "controller.animation.villager.baby"
+  },
+  "animate": [],
+  "pre_animation": [],
+  "initialize": [],
+  "scale": "0.9375"
+ },
+ "peredoz": {
+  "geometry": {
+   "default": "geometry.pa_peredoz_default"
+  },
+  "textures": {
+   "default": "pa_peredoz"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_peredoz.attack_bare_hand",
+   "swimming": "animation.pa_peredoz.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_peredoz.attack_bare_hand",
+   "swimming": "controller.animation.pa_peredoz.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "infectdjdj": {
+  "geometry": {
+   "default": "geometry.pa_infectdjdj_default"
+  },
+  "textures": {
+   "default": "pa_infectdjdj"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_infectdjdj.attack_bare_hand",
+   "swimming": "animation.pa_infectdjdj.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_infectdjdj.attack_bare_hand",
+   "swimming": "controller.animation.pa_infectdjdj.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "bykaskabogach": {
+  "geometry": {
+   "default": "geometry.pa_bykaskabogach_default"
+  },
+  "textures": {
+   "default": "pa_bykaskabogach"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_bykaskabogach.attack_bare_hand",
+   "swimming": "animation.pa_bykaskabogach.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_bykaskabogach.attack_bare_hand",
+   "swimming": "controller.animation.pa_bykaskabogach.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "terrorolist": {
+  "geometry": {
+   "default": "geometry.pa_terrorolist_default"
+  },
+  "textures": {
+   "default": "pa_terrorolist"
+  },
+  "animations": {
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "swimming": "animation.zombie.swimming",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "skeleton_attack": "animation.pa_terrorolist.attack"
+  },
+  "controllers": {
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "swimming": "controller.animation.zombie.swimming",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "skeleton_attack": "controller.animation.pa_terrorolist.attack"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_with_respect_to_player = 0.5;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "bylasslalapartaheyl": {
+  "geometry": {
+   "default": "geometry.pa_bylasslalapartaheyl_default"
+  },
+  "textures": {
+   "default": "pa_bylasslalapartaheyl"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_bylasslalapartaheyl.attack_bare_hand",
+   "swimming": "animation.pa_bylasslalapartaheyl.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_bylasslalapartaheyl.attack_bare_hand",
+   "swimming": "controller.animation.pa_bylasslalapartaheyl.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "blacknigaa": {
+  "geometry": {
+   "default": "geometry.pa_blacknigaa_default"
+  },
+  "textures": {
+   "default": "pa_blacknigaa"
+  },
+  "animations": {
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "swimming": "animation.humanoid.swimming",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "skeleton_attack": "animation.skeleton.attack"
+  },
+  "controllers": {
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "swimming": "controller.animation.humanoid.swimming",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "skeleton_attack": "controller.animation.skeleton.attack"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "pherustorik": {
+  "geometry": {
+   "default": "geometry.pa_pherustorik_default"
+  },
+  "textures": {
+   "default": "pa_pherustorik"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_pherustorik.attack_bare_hand",
+   "swimming": "animation.pa_pherustorik.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_pherustorik.attack_bare_hand",
+   "swimming": "controller.animation.pa_pherustorik.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "chigancjyibaron": {
+  "geometry": {
+   "default": "geometry.pa_chigancjyibaron_default"
+  },
+  "textures": {
+   "default": "pa_chigancjyibaron"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_chigancjyibaron.attack_bare_hand",
+   "swimming": "animation.pa_chigancjyibaron.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_chigancjyibaron.attack_bare_hand",
+   "swimming": "controller.animation.pa_chigancjyibaron.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "bykaskabanditranger": {
+  "geometry": {
+   "default": "geometry.pa_bykaskabanditranger_default"
+  },
+  "textures": {
+   "default": "pa_bykaskabanditranger"
+  },
+  "animations": {
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "swimming": "animation.zombie.swimming",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "skeleton_attack": "animation.pa_bykaskabanditranger.attack"
+  },
+  "controllers": {
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "swimming": "controller.animation.zombie.swimming",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "skeleton_attack": "controller.animation.pa_bykaskabanditranger.attack"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_with_respect_to_player = 0.5;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "rosliybandit": {
+  "geometry": {
+   "default": "geometry.pa_rosliybandit_default"
+  },
+  "textures": {
+   "default": "pa_rosliybandit"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_rosliybandit.attack_bare_hand",
+   "swimming": "animation.pa_rosliybandit.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_rosliybandit.attack_bare_hand",
+   "swimming": "controller.animation.pa_rosliybandit.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "bykaskapevobitmosh": {
+  "geometry": {
+   "default": "geometry.pa_bykaskapevobitmosh_default"
+  },
+  "textures": {
+   "default": "pa_bykaskapevobitmosh"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_bykaskapevobitmosh.attack_bare_hand",
+   "swimming": "animation.pa_bykaskapevobitmosh.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_bykaskapevobitmosh.attack_bare_hand",
+   "swimming": "controller.animation.pa_bykaskapevobitmosh.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "doistorikstrelok": {
+  "geometry": {
+   "default": "geometry.pa_doistorikstrelok_default"
+  },
+  "textures": {
+   "default": "pa_doistorikstrelok"
+  },
+  "animations": {
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "swimming": "animation.zombie.swimming",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "skeleton_attack": "animation.pa_doistorikstrelok.attack"
+  },
+  "controllers": {
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "swimming": "controller.animation.zombie.swimming",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "skeleton_attack": "controller.animation.pa_doistorikstrelok.attack"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_with_respect_to_player = 0.5;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "lvl2": {
+  "geometry": {
+   "default": "geometry.pa_lvl2_default"
+  },
+  "textures": {
+   "default": "pa_lvl2"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_lvl2.attack_bare_hand",
+   "swimming": "animation.pa_lvl2.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_lvl2.attack_bare_hand",
+   "swimming": "controller.animation.pa_lvl2.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "maniakybiak": {
+  "geometry": {
+   "default": "geometry.pa_maniakybiak_default"
+  },
+  "textures": {
+   "default": "pa_maniakybiak"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_maniakybiak.attack_bare_hand",
+   "swimming": "animation.pa_maniakybiak.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_maniakybiak.attack_bare_hand",
+   "swimming": "controller.animation.pa_maniakybiak.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "madmadmad": {
+  "geometry": {
+   "default": "geometry.pa_madmadmad_default"
+  },
+  "textures": {
+   "default": "pa_madmadmad"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_madmadmad.attack_bare_hand",
+   "swimming": "animation.pa_madmadmad.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_madmadmad.attack_bare_hand",
+   "swimming": "controller.animation.pa_madmadmad.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "bykaskabangit": {
+  "geometry": {
+   "default": "geometry.pa_bykaskabangit_default"
+  },
+  "textures": {
+   "default": "pa_bykaskabangit"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_bykaskabangit.attack_bare_hand",
+   "swimming": "animation.pa_bykaskabangit.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_bykaskabangit.attack_bare_hand",
+   "swimming": "controller.animation.pa_bykaskabangit.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "bykaskadobriden": {
+  "geometry": {
+   "default": "geometry.pa_bykaskadobriden_default",
+   "charged": "geometry.pa_bykaskadobriden_charged"
+  },
+  "textures": {
+   "default": "pa_bykaskadobriden",
+   "charged": "pa_bykaskadobriden_charged"
+  },
+  "animations": {
+   "creeper_head": "animation.pa_bykaskadobriden.look_at_target",
+   "creeper_legs": "animation.pa_bykaskadobriden.legs",
+   "creeper_swelling": "animation.pa_bykaskadobriden.swelling"
+  },
+  "controllers": {},
+  "animate": [
+   "creeper_head_controller",
+   "creeper_legs_controller",
+   "creeper_swelling_controller"
+  ],
+  "pre_animation": [
+   "variable.wobble = Math.sin(query.swell_amount * 5730) * query.swell_amount * 0.01 + 1.0;",
+   "variable.swelling_scale1 = (Math.pow(Math.clamp(query.swell_amount, 0.0, 1.0), 4.0) * 0.4 + 1.0) * variable.wobble;",
+   "variable.swelling_scale2 = (Math.pow(Math.clamp(query.swell_amount, 0.0, 1.0), 4.0) * 0.1 + 1.0) / variable.wobble;",
+   "variable.leg_rot = Math.cos(query.modified_distance_moved * 38.17326) * 80.22 * query.modified_move_speed;",
+   "variable.flash = Math.mod(Math.Round(query.swell_amount * 10.0), 2.0);"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "bykaksaprohisiy": {
+  "geometry": {
+   "default": "geometry.pa_bykaksaprohisiy_default"
+  },
+  "textures": {
+   "default": "pa_bykaksaprohisiy"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_bykaksaprohisiy.attack_bare_hand",
+   "swimming": "animation.pa_bykaksaprohisiy.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_bykaksaprohisiy.attack_bare_hand",
+   "swimming": "controller.animation.pa_bykaksaprohisiy.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "bykaskabomj22": {
+  "geometry": {
+   "default": "geometry.pa_bykaskabomj22_default"
+  },
+  "textures": {
+   "default": "pa_bykaskabomj22"
+  },
+  "animations": {
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "swimming": "animation.humanoid.swimming",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "skeleton_attack": "animation.skeleton.attack"
+  },
+  "controllers": {
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "swimming": "controller.animation.humanoid.swimming",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "skeleton_attack": "controller.animation.skeleton.attack"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "imperator": {
+  "geometry": {
+   "default": "geometry.pa_imperator_default"
+  },
+  "textures": {
+   "default": "pa_imperator"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.humanoid.big_head",
+   "look_at_target_default": "animation.humanoid.look_at_target.default",
+   "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+   "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+   "move": "animation.humanoid.move",
+   "riding.arms": "animation.humanoid.riding.arms",
+   "riding.legs": "animation.humanoid.riding.legs",
+   "holding": "animation.humanoid.holding",
+   "brandish_spear": "animation.humanoid.brandish_spear",
+   "charging": "animation.humanoid.charging",
+   "attack.rotations": "animation.humanoid.attack.rotations",
+   "sneaking": "animation.humanoid.sneaking",
+   "bob": "animation.humanoid.bob",
+   "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+   "use_item_progress": "animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_imperator.attack_bare_hand",
+   "swimming": "animation.pa_imperator.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.humanoid.look_at_target",
+   "move": "controller.animation.humanoid.move",
+   "riding": "controller.animation.humanoid.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.humanoid.brandish_spear",
+   "charging": "controller.animation.humanoid.charging",
+   "attack": "controller.animation.humanoid.attack",
+   "sneaking": "controller.animation.humanoid.sneaking",
+   "bob": "controller.animation.humanoid.bob",
+   "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow",
+   "use_item_progress": "controller.animation.humanoid.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_imperator.attack_bare_hand",
+   "swimming": "controller.animation.pa_imperator.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "bykaskaflyangry": {
+  "geometry": {
+   "default": "geometry.pa_bykaskaflyangry_default"
+  },
+  "textures": {
+   "default": "pa_bykaskaflyangry",
+   "shooting": "pa_bykaskaflyangry"
+  },
+  "animations": {
+   "move": "animation.pa_bykaskaflyangry.move",
+   "scale": "animation.pa_bykaskaflyangry.scale"
+  },
+  "controllers": {
+   "move": "controller.animation.pa_bykaskaflyangry.move",
+   "scale": "controller.animation.pa_bykaskaflyangry.scale"
+  },
+  "animate": [],
+  "pre_animation": [],
+  "initialize": [],
+  "scale": null
+ },
+ "cyber_bykaska2033": {
+  "geometry": {
+   "default": "geometry.pa_cyber_bykaska2033_default"
+  },
+  "textures": {
+   "default": "pa_cyber_bykaska2033"
+  },
+  "animations": {
+   "humanoid_big_head": "animation.pa_cyber_bykaska2033.big_head",
+   "look_at_target_default": "animation.pa_cyber_bykaska2033.look_at_target.default",
+   "look_at_target_gliding": "animation.pa_cyber_bykaska2033.look_at_target.gliding",
+   "look_at_target_swimming": "animation.pa_cyber_bykaska2033.look_at_target.swimming",
+   "move": "animation.pa_cyber_bykaska2033.move",
+   "riding.arms": "animation.pa_cyber_bykaska2033.riding.arms",
+   "riding.legs": "animation.pa_cyber_bykaska2033.riding.legs",
+   "holding": "animation.pa_cyber_bykaska2033.holding",
+   "brandish_spear": "animation.pa_cyber_bykaska2033.brandish_spear",
+   "charging": "animation.pa_cyber_bykaska2033.charging",
+   "attack.rotations": "animation.pa_cyber_bykaska2033.attack.rotations",
+   "sneaking": "animation.pa_cyber_bykaska2033.sneaking",
+   "bob": "animation.pa_cyber_bykaska2033.bob",
+   "damage_nearby_mobs": "animation.pa_cyber_bykaska2033.damage_nearby_mobs",
+   "bow_and_arrow": "animation.pa_cyber_bykaska2033.bow_and_arrow",
+   "use_item_progress": "animation.pa_cyber_bykaska2033.use_item_progress",
+   "zombie_attack_bare_hand": "animation.pa_cyber_bykaska2033.attack_bare_hand",
+   "swimming": "animation.pa_cyber_bykaska2033.swimming"
+  },
+  "controllers": {
+   "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head",
+   "look_at_target": "controller.animation.pa_cyber_bykaska2033.look_at_target",
+   "move": "controller.animation.pa_cyber_bykaska2033.move",
+   "riding": "controller.animation.pa_cyber_bykaska2033.riding",
+   "holding": "controller.animation.humanoid.holding",
+   "brandish_spear": "controller.animation.pa_cyber_bykaska2033.brandish_spear",
+   "charging": "controller.animation.pa_cyber_bykaska2033.charging",
+   "attack": "controller.animation.pa_cyber_bykaska2033.attack",
+   "sneaking": "controller.animation.pa_cyber_bykaska2033.sneaking",
+   "bob": "controller.animation.pa_cyber_bykaska2033.bob",
+   "damage_nearby_mobs": "controller.animation.pa_cyber_bykaska2033.damage_nearby_mobs",
+   "bow_and_arrow": "controller.animation.pa_cyber_bykaska2033.bow_and_arrow",
+   "use_item_progress": "controller.animation.pa_cyber_bykaska2033.use_item_progress",
+   "zombie_attack_bare_hand": "controller.animation.pa_cyber_bykaska2033.attack_bare_hand",
+   "swimming": "controller.animation.pa_cyber_bykaska2033.swimming"
+  },
+  "animate": [],
+  "pre_animation": [
+   "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+   "variable.riding_y_offset_baby_scaling = query.is_baby ? -3.5 : 0.0;",
+   "variable.riding_y_offset_with_respect_to_player = 1.0;",
+   "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+   "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+   "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;"
+  ],
+  "initialize": [],
+  "scale": null
+ },
+ "caaadssdergg_bullet": {
+  "geometry": {
+   "default": "geometry.pa_caaadssdergg_bullet"
+  },
+  "textures": {
+   "default": "pa_caaadssdergg_bullet"
+  },
+  "animations": {
+   "move": "animation.pabullet.move"
+  },
+  "controllers": {},
+  "animate": [
+   "move"
+  ],
+  "pre_animation": [],
+  "initialize": [],
+  "scale": null
+ },
+ "mutantexe": {
+  "geometry": {
+   "default": "geometry.pa_mutantexe_default"
+  },
+  "textures": {
+   "default": "pa_mutantexe"
+  },
+  "animations": {
+   "default_leg_pose": "animation.pa_mutantexe.default_leg_pose",
+   "look_at_target": "animation.pa_mutantexe.look_at_target",
+   "walk": "animation.pa_mutantexe.walk"
+  },
+  "controllers": {
+   "move": "controller.animation.pa_mutantexe.move"
+  },
+  "animate": [],
+  "pre_animation": [],
+  "initialize": [],
+  "scale": null
+ }
+}

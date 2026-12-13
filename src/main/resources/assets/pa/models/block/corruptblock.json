@@ -1,0 +1,9 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "top": "pa:block/pa_corruptblock_up",
+  "bottom": "pa:block/pa_corruptblock_down",
+  "side": "pa:block/pa_corruptblock_side",
+  "particle": "pa:block/pa_corruptblock_side"
+ }
+}

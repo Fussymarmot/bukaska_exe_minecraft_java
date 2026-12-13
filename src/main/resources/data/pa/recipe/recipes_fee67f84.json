@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "A",
+  "B"
+ ],
+ "key": {
+  "A": "minecraft:dirt",
+  "B": "minecraft:coal"
+ },
+ "result": {
+  "id": "pa:chigan1_spawn_egg",
+  "count": 1
+ }
+}
